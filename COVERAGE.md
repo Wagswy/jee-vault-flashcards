@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **2 / 54** (#1 Coordination Compounds, #2 Three-Dimensional Geometry) |
-| Next Unit | **#3 Matrices & Determinants** (`math-09`) |
-| Upgraded Cards (Verified) | **215** |
+| Units Fully Researched, Upgraded & Python-Verified | **3 / 54** (#1 Coordination Compounds, #2 Three-Dimensional Geometry, #3 Matrices & Determinants) |
+| Next Unit | **#4 Sequences & Series** (`math-06`) |
+| Upgraded Cards (Verified) | **325** |
 
 ---
 
@@ -23,17 +23,17 @@
 |---:|---|---|---|---:|---:|---|---|---:|
 | **1** | **Coordination Compounds** | Chemistry | `chem-17` | **1.9** | 57 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
 | **2** | **Three-Dimensional Geometry** | Maths | `math-26` | **1.8** | 58 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **105** |
-| 3 | Matrices & Determinants | Maths | `math-09` | 1.7 | 58 / 58 | Big (100–150) | Queued (Next) | 7 |
-| 4 | Sequences & Series | Maths | `math-04` | 1.7 | 57 / 58 | Big (100–150) | Queued | 7 |
+| **3** | **Matrices & Determinants** | Maths | `math-09` | **1.7** | 58 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
+| 4 | Sequences & Series | Maths | `math-06` | 1.7 | 57 / 58 | Big (100–150) | Queued (Next) | 7 |
 | 5 | Some Basic Principles of Organic Chemistry (GOC) | Chemistry | `chem-20`, `chem-21` | 1.7 | 53 / 58 | Big (100–150) | Queued | 14 |
 | 6 | Optics (Ray & Wave Optics) | Physics | `phy-23`, `phy-24` | 1.6+ | 55 / 58 | Big (100–150) | Queued | 14 |
 | 7 | Current Electricity | Physics | `phy-17` | 1.6 | 50 / 58 | Big (100–150) | Queued | 7 |
 | 8 | Chemical Bonding & Molecular Structure | Chemistry | `chem-04` | 1.5 | 54 / 58 | Big (100–150) | Queued | 7 |
 | 9 | Electrostatics | Physics | `phy-15`, `phy-16` | 1.5 | 53 / 58 | Big (100–150) | Queued | 14 |
 | 10 | d- and f-Block Elements | Chemistry | `chem-16` | 1.5 | 51 / 58 | Big (100–150) | Queued | 7 |
-| 11 | Integral Calculus (Indefinite, Definite, Area) | Maths | `math-15`, `math-16`, `math-17` | 1.4+ | 55 / 58 | Big (100–150) | Queued | 21 |
-| 12 | Vector Algebra | Maths | `math-19` | 1.3 | 56 / 58 | Big (100–150) | Queued | 7 |
-| 13 | Differential Equations | Maths | `math-18` | 1.3 | 55 / 58 | Big (100–150) | Queued | 7 |
+| 11 | Integral Calculus (Indefinite, Definite, Area) | Maths | `math-21`, `math-22`, `math-23` | 1.4+ | 55 / 58 | Big (100–150) | Queued | 21 |
+| 12 | Vector Algebra | Maths | `math-25` | 1.3 | 56 / 58 | Big (100–150) | Queued | 7 |
+| 13 | Differential Equations | Maths | `math-24` | 1.3 | 55 / 58 | Big (100–150) | Queued | 7 |
 | 14 | Rotational Motion | Physics | `phy-07` | 1.3 | 51 / 58 | Big (100–150) | Queued | 7 |
 | 15 | Hydrocarbons | Chemistry | `chem-22` | 1.3 | 48 / 58 | Big (100–150) | Queued | 7 |
 | 16 | Chemical Thermodynamics | Chemistry | `chem-05` | 1.2 | 57 / 58 | Big (100–150) | Queued | 7 |
@@ -67,13 +67,13 @@
 | 44 | Organic Compounds Containing Nitrogen (Amines) | Chemistry | `chem-27` | 0.9 | 41 / 58 | Small (50–75) | Queued | 7 |
 | 45 | Principles Related to Practical Chemistry | Chemistry | `chem-29` | 0.9 | 40 / 58 | Small (50–75) | Queued | 7 |
 | 46 | Sets, Relations & Functions | Maths | `math-01`, `math-02` | 1.0 | 46 / 58 | Big (100–150) | Queued | 14 |
-| 47 | Complex Numbers & Quadratic Equations | Maths | `math-03`, `math-05` | 1.0 | 45 / 58 | Big (100–150) | Queued | 14 |
-| 48 | Permutations & Combinations | Maths | `math-06` | 1.0 | 44 / 58 | Small (50–75) | Queued | 7 |
-| 49 | Binomial Theorem & Its Simple Applications | Maths | `math-07` | 1.0 | 44 / 58 | Small (50–75) | Queued | 7 |
-| 50 | Limit, Continuity & Differentiability | Maths | `math-11`, `math-12`, `math-13`, `math-14` | 1.2 | 50 / 58 | Big (100–150) | Queued | 28 |
-| 51 | Coordinate Geometry (Straight Lines, Circles, Conics) | Maths | `math-22`, `math-23`, `math-24`, `math-25`, `math-26` | 1.2 | 52 / 58 | Big (100–150) | Queued | 35 |
-| 52 | Statistics & Probability | Maths | `math-08`, `math-27` | 1.1 | 49 / 58 | Big (100–150) | Queued | 14 |
-| 53 | Trigonometry | Maths | `math-28`, `math-29` | 0.9 | 43 / 58 | Small (50–75) | Queued | 14 |
+| 47 | Complex Numbers & Quadratic Equations | Maths | `math-04`, `math-05` | 1.0 | 45 / 58 | Big (100–150) | Queued | 14 |
+| 48 | Permutations & Combinations | Maths | `math-07` | 1.0 | 44 / 58 | Small (50–75) | Queued | 7 |
+| 49 | Binomial Theorem & Its Simple Applications | Maths | `math-08` | 1.0 | 44 / 58 | Small (50–75) | Queued | 7 |
+| 50 | Limit, Continuity & Differentiability | Maths | `math-17`, `math-18`, `math-19`, `math-20` | 1.2 | 50 / 58 | Big (100–150) | Queued | 28 |
+| 51 | Coordinate Geometry (Straight Lines, Circles, Conics) | Maths | `math-12`, `math-13`, `math-14`, `math-15`, `math-16` | 1.2 | 52 / 58 | Big (100–150) | Queued | 35 |
+| 52 | Statistics & Probability | Maths | `math-27`, `math-28` | 1.1 | 49 / 58 | Big (100–150) | Queued | 14 |
+| 53 | Trigonometry | Maths | `math-10`, `math-11` | 0.9 | 43 / 58 | Small (50–75) | Queued | 14 |
 | 54 | Purification & Characterisation of Organic Compounds | Chemistry | `chem-29` | 0.8 | 38 / 58 | Small (50–75) | Queued | 7 |
 
 ---
@@ -116,6 +116,24 @@
 | 2.7 | Angle Between Two Lines, Parallelism, Perpendicularity & Quadratic DC Relations | 10 | Complete |
 | 2.8 | 3D Coordinate Basics, Section Formula, Projections & Distance Along Direction | 6 | Complete |
 | | **Total (`math-26`)** | **105** | **100% Covered** |
+
+### #3. Matrices & Determinants (`math-09`) — **110 Cards (COMPLETED & PYTHON-VERIFIED)**
+- **Research File:** `research/matrices-and-determinants.md`
+- **Syllabus Note:** Elementary row/column operations for inverse removed per NTA 2024–2027 syllabus; 100% aligned to 2024–2026 shift distribution (Systems of Linear Equations 33%, Adjoint/Determinant Chains 26%, Matrix Powers & Cayley–Hamilton 20%).
+- **Card Type Breakdown:** Formula (12) · Concept (11) · Problem / PYQ (77 — 70.0%, including 68 verified 2024–2026 shift-tagged PYQs) · Exception / Trap (6) · Diagram (4 inline SVGs)
+
+| # | Official NTA Sub-Topic | Card Count | Status |
+|---:|---|---:|---|
+| 3.1 | Systems of Linear Equations, Consistency & Cramer's Rule | 25 | Complete |
+| 3.2 | Adjoint, Inverse & Nested Determinant Chains | 22 | Complete |
+| 3.3 | Matrix Powers, Algebra & Characteristic Polynomials (Cayley–Hamilton) | 20 | Complete |
+| 3.4 | Determinant Evaluation: Operations, Functions, Limits & Standard Determinants | 12 | Complete |
+| 3.5 | Special Matrices (Symmetric, Skew-Symmetric, Orthogonal, Householder) & Counting | 13 | Complete |
+| 3.6 | Reconstructing Matrices from Column Action & Linear Maps | 6 | Complete |
+| 3.7 | Matrix Fundamentals, Order, Multiplication & Trace | 6 | Complete |
+| 3.8 | Area of Triangle, Collinearity & Line Equation Using Determinants | 6 | Complete |
+| | **Total (`math-09`)** | **110** | **100% Covered** |
+
 
 ---
 
