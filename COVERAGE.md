@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **11 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
-| Next Unit (Priority Queue) | **#7 Current Electricity (`phy-19`) → #8 Chemical Bonding (`chem-04`) → #9 Electrostatics (`phy-17`, `phy-18`)** |
-| Upgraded Cards (Verified) | **1,156** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 70 + 92 + 86 + 98) |
+| Units Fully Researched, Upgraded & Python-Verified | **12 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
+| Next Unit (Priority Queue) | **#8 Chemical Bonding (`chem-04`) → #9 Electrostatics (`phy-17`, `phy-18`) → #10 d- and f-Block Elements (`chem-16`)** |
+| Upgraded Cards (Verified) | **1,271** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98) |
 
 ---
 
@@ -27,8 +27,8 @@
 | **4** | **Sequences & Series** | Maths | `math-06` | **1.7** | 57 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
 | **5** | **GOC & Isomerism (`chem-20`) + Purification & Characterisation (`chem-21`)** | Chemistry | `chem-20`, `chem-21` | **1.7+** | 53 / 58 | Big (115) + Med (70) | **COMPLETED & VERIFIED** | **185** (115 + 70) |
 | **6** | **Optics (Ray Optics `phy-25` + Wave Optics `phy-26`)** | Physics | `phy-25`, `phy-26` | **1.6+** | 55 / 58 | Big (110) + Med (80) | **COMPLETED & VERIFIED** | **190** (110 + 80) |
-| 7 | Current Electricity | Physics | `phy-19` | 1.6 | 50 / 58 | Big (100–150) | Queued (Next) | 7 |
-| 8 | Chemical Bonding & Molecular Structure | Chemistry | `chem-04` | 1.5 | 54 / 58 | Big (100–150) | Queued | 7 |
+| **7** | **Current Electricity** | Physics | `phy-19` | **1.6** | 50 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **115** |
+| 8 | Chemical Bonding & Molecular Structure | Chemistry | `chem-04` | 1.5 | 54 / 58 | Big (100–150) | Queued (Next) | 7 |
 | 9 | Electrostatics | Physics | `phy-15`, `phy-16` | 1.5 | 53 / 58 | Big (100–150) | Queued | 14 |
 | 10 | d- and f-Block Elements | Chemistry | `chem-16` | 1.5 | 51 / 58 | Big (100–150) | Queued | 7 |
 | 11 | Integral Calculus (Indefinite, Definite, **Area Under Curves — Priority #3 DONE**) | Maths | `math-21`, `math-22`, **`math-23`** | 1.4+ | 55 / 58 | Big (100–150) | **Area (`math-23`) COMPLETED & VERIFIED** (`math-21`, `math-22` Queued) | **100** (86 + 14) |
@@ -192,6 +192,21 @@
 | 26.5 | Polarisation (Malus's Law, Brewster's Law, Polaroids & Optical Activity) | 13 | Complete |
 | | **Total (`phy-26`)** | **80** | **100% Covered** |
 
+### #7. Current Electricity (`phy-19`) — **115 Cards (COMPLETED & PYTHON-VERIFIED)**
+- **Research File:** `research/current-electricity.md`
+- **Syllabus Note:** Carbon resistor colour codes excluded per official NTA 2024–2027 syllabus; covers all core NTA Unit 12 sub-topics plus Experimental Skills (Metre Bridge, Galvanometer Half-Deflection & Ammeter/Voltmeter Conversion).
+- **Card Type Breakdown:** Formula (15) · Concept (21) · Problem / PYQ (79 — 68.7%, including 58 verified 2024–2026 shift-tagged PYQs) · Inline SVGs (3)
+
+| # | Official NTA Sub-Topic | Card Count | Status |
+|---:|---|---:|---|
+| 19.1 | Electric Current, Drift Velocity, Mobility & Ohm's Law | 18 | Complete |
+| 19.2 | Resistance, Wire Stretching, Symmetry Networks & Temperature Dependence | 26 | Complete |
+| 19.3 | Cells, Internal Resistance, Grouping & Maximum Power Transfer | 20 | Complete |
+| 19.4 | Kirchhoff's Laws, Nodal Analysis, Electrical Power & Heating | 18 | Complete |
+| 19.5 | Wheatstone Bridge & Metre Bridge | 14 | Complete |
+| 19.6 | Moving-Coil Galvanometer, Ammeter/Voltmeter Conversion & Half-Deflection Lab | 19 | Complete |
+| | **Total (`phy-19`)** | **115** | **100% Covered** |
+
 ---
 
 ## Sub-Topic Checklists — Queued Units (To Be Populated Unit-by-Unit)
@@ -208,7 +223,7 @@
 9. **Kinetic Theory of Gases** (`phy-12`): Equation of state, RMS/average/most probable speeds, degrees of freedom, equipartition of energy, specific heats, mean free path.
 10. **Oscillations & Waves** (`phy-13`, `phy-14`): SHM equations, spring-block & simple pendulum, energy in SHM, travelling waves, superposition, standing waves, organ pipes, beats.
 11. **Electrostatics** (`phy-15`, `phy-16`): Coulomb's law, electric field & dipoles, Gauss's law, electric potential & energy, conductors, capacitors & dielectrics.
-12. **Current Electricity** (`phy-17`): Drift velocity, Ohm's law, temperature dependence of resistivity, Kirchhoff's laws, Wheatstone bridge, metre bridge, cells & internal resistance.
+12. **Current Electricity** (`phy-19`): **COMPLETED (115 cards — see detailed table above).**
 13. **Magnetic Effects of Current & Magnetism** (`phy-18`, `phy-19`): Biot-Savart law, Ampere's law, Lorentz force, moving-coil galvanometer (ammeter/voltmeter), magnetic dipole, para/dia/ferromagnetism.
 14. **Electromagnetic Induction & Alternating Currents** (`phy-20`, `phy-21`): Faraday's & Lenz's laws, motional EMF, self/mutual inductance, AC peak/RMS, LCR series resonance, power factor, transformers.
 15. **Electromagnetic Waves** (`phy-24`): **COMPLETED (70 cards — see detailed table above).**
