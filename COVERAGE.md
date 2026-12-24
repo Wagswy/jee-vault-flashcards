@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **5 / 54** (#1 Coordination Compounds, #2 Three-Dimensional Geometry, #3 Matrices & Determinants, Priority #1 Electromagnetic Waves, Priority #2 Semiconductors) |
-| Next Unit (User Priority Queue) | **Priority #3 Area Under Curves (`math-23`) → Priority #4 Differential Equations (`math-24`) → Sequences & Series (`math-06`, built & verified) → GOC (`chem-20`, `chem-21`)** |
-| Upgraded Cards (Verified) | **487** *(plus 110 verified for `math-06` queued for commit right after Priority #3 & #4)* |
+| Units Fully Researched, Upgraded & Python-Verified | **8 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
+| Next Unit (Priority Queue) | **#5 General Organic Chemistry (`chem-20`, `chem-21`) → #6 Optics (`phy-23`, `phy-24`) → #7 Current Electricity (`phy-17`)** |
+| Upgraded Cards (Verified) | **781** (110 + 105 + 110 + 70 + 92 + 86 + 98 + 110) |
 
 ---
 
@@ -24,16 +24,16 @@
 | **1** | **Coordination Compounds** | Chemistry | `chem-17` | **1.9** | 57 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
 | **2** | **Three-Dimensional Geometry** | Maths | `math-26` | **1.8** | 58 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **105** |
 | **3** | **Matrices & Determinants** | Maths | `math-09` | **1.7** | 58 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
-| 4 | Sequences & Series | Maths | `math-06` | 1.7 | 57 / 58 | Big (100–150) | Built & Verified (Queued after 4 Priority Units) | 7 |
+| **4** | **Sequences & Series** | Maths | `math-06` | **1.7** | 57 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
 | 5 | Some Basic Principles of Organic Chemistry (GOC) | Chemistry | `chem-20`, `chem-21` | 1.7 | 53 / 58 | Big (100–150) | Queued (Next) | 14 |
 | 6 | Optics (Ray & Wave Optics) | Physics | `phy-23`, `phy-24` | 1.6+ | 55 / 58 | Big (100–150) | Queued | 14 |
 | 7 | Current Electricity | Physics | `phy-17` | 1.6 | 50 / 58 | Big (100–150) | Queued | 7 |
 | 8 | Chemical Bonding & Molecular Structure | Chemistry | `chem-04` | 1.5 | 54 / 58 | Big (100–150) | Queued | 7 |
 | 9 | Electrostatics | Physics | `phy-15`, `phy-16` | 1.5 | 53 / 58 | Big (100–150) | Queued | 14 |
 | 10 | d- and f-Block Elements | Chemistry | `chem-16` | 1.5 | 51 / 58 | Big (100–150) | Queued | 7 |
-| 11 | Integral Calculus (Indefinite, Definite, Area) | Maths | `math-21`, `math-22`, `math-23` | 1.4+ | 55 / 58 | Big (100–150) | Queued | 21 |
+| 11 | Integral Calculus (Indefinite, Definite, **Area Under Curves — Priority #3 DONE**) | Maths | `math-21`, `math-22`, **`math-23`** | 1.4+ | 55 / 58 | Big (100–150) | **Area (`math-23`) COMPLETED & VERIFIED** (`math-21`, `math-22` Queued) | **100** (86 + 14) |
 | 12 | Vector Algebra | Maths | `math-25` | 1.3 | 56 / 58 | Big (100–150) | Queued | 7 |
-| 13 | Differential Equations | Maths | `math-24` | 1.3 | 55 / 58 | Big (100–150) | Queued | 7 |
+| **13** | **Differential Equations** *(User Priority #4)* | Maths | `math-24` | **1.3** | 55 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **98** |
 | 14 | Rotational Motion | Physics | `phy-07` | 1.3 | 51 / 58 | Big (100–150) | Queued | 7 |
 | 15 | Hydrocarbons | Chemistry | `chem-22` | 1.3 | 48 / 58 | Big (100–150) | Queued | 7 |
 | 16 | Chemical Thermodynamics | Chemistry | `chem-05` | 1.2 | 57 / 58 | Big (100–150) | Queued | 7 |
@@ -227,3 +227,51 @@
 12. **Vector Algebra** (`math-19`): Addition, scalar & vector products, projection, geometric applications.
 13. **Statistics & Probability** (`math-08`, `math-27`): Mean, median, mode, variance, standard deviation; conditional probability, Bayes' theorem, random variables.
 14. **Trigonometry** (`math-28`, `math-29`): Trigonometric identities, functions, inverse trigonometric functions & principal value branches.
+
+---
+
+### Priority #3. Area Under Curves (`math-23`) — **86 Cards (COMPLETED & PYTHON-VERIFIED)**
+- **Research File:** `research/area-under-curves.md`
+- **Verification:** 48 independent Python numerical & analytical checks PASSED · 65 / 86 problems (75.6%, including 50 shift-tagged 2024–2026 PYQs) · 4 inline SVG diagrams.
+
+| # | Official NTA Sub-Topic | Card Count | Status |
+|---:|---|---:|---|
+| 1 | Core Formulas, Strip Choice ($dx$ vs $dy$) & Standard Shortcuts | 14 | Complete |
+| 2 | Area Involving Line & Curve | 18 | Complete |
+| 3 | Area Involving Modulus, Max & Min | 20 | Complete |
+| 4 | Area Involving Two Parabolas | 12 | Complete |
+| 5 | Area Involving Circle, Ellipse & Conics | 12 | Complete |
+| 6 | Curve Tracing & Multi-Concept Area Problems | 10 | Complete |
+| | **Total** | **86** | **Complete** |
+
+---
+
+### Priority #4. Differential Equations (`math-24`) — **98 Cards (COMPLETED & PYTHON-VERIFIED)**
+- **Research File:** `research/differential-equations.md`
+- **Verification:** 34 independent Python ODE & IVP checks PASSED · 75 / 98 problems (76.5%, including 49 shift-tagged 2024–2026 PYQs) · 4 inline SVG diagrams.
+
+| # | Official NTA Sub-Topic | Card Count | Status |
+|---:|---|---:|---|
+| 1 | Order, Degree & Method Selection | 12 | Complete |
+| 2 | Linear First-Order DE (in $y$ and in $x$) | 24 | Complete |
+| 3 | Variable Separable & Reducible Forms | 18 | Complete |
+| 4 | Homogeneous & Reducible to Homogeneous | 12 | Complete |
+| 5 | Bernoulli, Reducible & Exact Differentials | 14 | Complete |
+| 6 | Integral & Limit-Defined ODEs | 10 | Complete |
+| 7 | Applications: Cooling, Growth & Geometry | 8 | Complete |
+| | **Total** | **98** | **Complete** |
+
+---
+
+### #4. Sequences & Series (`math-06`) — **110 Cards (COMPLETED & PYTHON-VERIFIED)**
+- **Research File:** `research/sequences-and-series.md`
+- **Verification:** 73 exact Python `Fraction` checks PASSED · 73 / 110 problems (66.4%, including 62 shift-tagged 2024–2026 PYQs) · 4 inline SVG diagrams.
+
+| # | Official NTA Sub-Topic | Card Count | Status |
+|---:|---|---:|---|
+| 1 | Arithmetic Progression (AP), Common Terms & Properties | 28 | Complete |
+| 2 | Geometric Progression (GP) & Infinite GP | 24 | Complete |
+| 3 | AM, GM & AM–GM Inequality | 18 | Complete |
+| 4 | Telescoping ($V_n$ Method), Sophie Germain & Special Series | 22 | Complete |
+| 5 | Arithmetico-Geometric Progression (AGP) & Mixed Series | 18 | Complete |
+| | **Total** | **110** | **Complete** |
