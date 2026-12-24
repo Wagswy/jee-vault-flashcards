@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **8 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
-| Next Unit (Priority Queue) | **#5 General Organic Chemistry (`chem-20`, `chem-21`) → #6 Optics (`phy-23`, `phy-24`) → #7 Current Electricity (`phy-17`)** |
-| Upgraded Cards (Verified) | **781** (110 + 105 + 110 + 70 + 92 + 86 + 98 + 110) |
+| Units Fully Researched, Upgraded & Python-Verified | **10 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
+| Next Unit (Priority Queue) | **#6 Optics (`phy-25`, `phy-26`) → #7 Current Electricity (`phy-19`) → #8 Chemical Bonding (`chem-04`)** |
+| Upgraded Cards (Verified) | **966** (110 + 105 + 110 + 110 + 115 + 70 + 70 + 92 + 86 + 98) |
 
 ---
 
@@ -25,9 +25,9 @@
 | **2** | **Three-Dimensional Geometry** | Maths | `math-26` | **1.8** | 58 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **105** |
 | **3** | **Matrices & Determinants** | Maths | `math-09` | **1.7** | 58 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
 | **4** | **Sequences & Series** | Maths | `math-06` | **1.7** | 57 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
-| 5 | Some Basic Principles of Organic Chemistry (GOC) | Chemistry | `chem-20`, `chem-21` | 1.7 | 53 / 58 | Big (100–150) | Queued (Next) | 14 |
-| 6 | Optics (Ray & Wave Optics) | Physics | `phy-23`, `phy-24` | 1.6+ | 55 / 58 | Big (100–150) | Queued | 14 |
-| 7 | Current Electricity | Physics | `phy-17` | 1.6 | 50 / 58 | Big (100–150) | Queued | 7 |
+| **5** | **GOC & Isomerism (`chem-20`) + Purification & Characterisation (`chem-21`)** | Chemistry | `chem-20`, `chem-21` | **1.7+** | 53 / 58 | Big (115) + Med (70) | **COMPLETED & VERIFIED** | **185** (115 + 70) |
+| 6 | Optics (Ray & Wave Optics) | Physics | `phy-25`, `phy-26` | 1.6+ | 55 / 58 | Big (100–150) | Queued (Next) | 14 |
+| 7 | Current Electricity | Physics | `phy-19` | 1.6 | 50 / 58 | Big (100–150) | Queued | 7 |
 | 8 | Chemical Bonding & Molecular Structure | Chemistry | `chem-04` | 1.5 | 54 / 58 | Big (100–150) | Queued | 7 |
 | 9 | Electrostatics | Physics | `phy-15`, `phy-16` | 1.5 | 53 / 58 | Big (100–150) | Queued | 14 |
 | 10 | d- and f-Block Elements | Chemistry | `chem-16` | 1.5 | 51 / 58 | Big (100–150) | Queued | 7 |
@@ -275,3 +275,30 @@
 | 4 | Telescoping ($V_n$ Method), Sophie Germain & Special Series | 22 | Complete |
 | 5 | Arithmetico-Geometric Progression (AGP) & Mixed Series | 18 | Complete |
 | | **Total** | **110** | **Complete** |
+
+
+### Unit #5A: General Organic Chemistry (GOC) & Isomerism (`chem-20`) — COMPLETED (115 Verified Cards)
+Research file: `research/general-organic-chemistry.md` · Problems: **57 / 115 (49.6%)** · Shift-tagged 2024–2026 PYQs: **41** · Inline SVGs: **4** · Python-verified: **Yes**
+
+| Sub-topic Code | Sub-topic | Cards |
+|---|---|---:|
+| `20.1` | IUPAC Nomenclature, Hybridisation, DBE & Bonding | 14 |
+| `20.2` | Electronic Effects ($I$, $R/M$, $E$, Hyperconjugation, SIR) | 20 |
+| `20.3` | Reactive Intermediates (Carbocations, Carbanions, Radicals, Carbenes, Benzyne) | 19 |
+| `20.4` | Aromaticity & Hückel's Rule (Benzenoid, Heterocyclic, Non-Benzenoid, Quasi-Aromatic) | 15 |
+| `20.5` | Acidity, $pK_a$ & Basicity Orders (Ortho Effect, SIP, Aqueous Amines, Heterocycles) | 22 |
+| `20.6` | Structural Isomerism, Tautomerism & Physical Properties | 12 |
+| `20.7` | Stereoisomerism ($E/Z$, $R/S$, Optical/Meso Counts, Conformations, Atropisomers) | 13 |
+| **Total** | **Zero empty sub-topics** | **115** |
+
+### Unit #5B: Purification & Characterisation of Organic Compounds (`chem-21`) — COMPLETED (70 Verified Cards)
+Research file: `research/purification-and-characterisation.md` · Problems: **35 / 70 (50.0%)** · Shift-tagged 2024–2026 PYQs: **8** · Inline SVGs: **3** · Python-verified: **Yes**
+
+| Sub-topic Code | Sub-topic | Cards |
+|---|---|---:|
+| `21.1` | Purification Methods (Simple, Fractional, Vacuum & Steam Distillation, Crystallisation, Sublimation, Extraction) | 14 |
+| `21.2` | Chromatography (Column, TLC, Paper Partition, $R_f$ & Visualisation) | 11 |
+| `21.3` | Qualitative Elemental Analysis (Lassaigne's Test for N, S, N+S, X; Phosphorus; CuO; Beilstein) | 15 |
+| `21.4` | Quantitative Analysis — C & H (Liebig) and N (Dumas & Kjeldahl) | 17 |
+| `21.5` | Quantitative Analysis — Halogens, S, P (Carius), Oxygen (Aluise) & Molar Mass Methods | 13 |
+| **Total** | **Zero empty sub-topics** | **70** |
