@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **3 / 54** (#1 Coordination Compounds, #2 Three-Dimensional Geometry, #3 Matrices & Determinants) |
-| Next Unit | **#4 Sequences & Series** (`math-06`) |
-| Upgraded Cards (Verified) | **325** |
+| Units Fully Researched, Upgraded & Python-Verified | **5 / 54** (#1 Coordination Compounds, #2 Three-Dimensional Geometry, #3 Matrices & Determinants, Priority #1 Electromagnetic Waves, Priority #2 Semiconductors) |
+| Next Unit (User Priority Queue) | **Priority #3 Area Under Curves (`math-23`) → Priority #4 Differential Equations (`math-24`) → Sequences & Series (`math-06`, built & verified) → GOC (`chem-20`, `chem-21`)** |
+| Upgraded Cards (Verified) | **487** *(plus 110 verified for `math-06` queued for commit right after Priority #3 & #4)* |
 
 ---
 
@@ -24,8 +24,8 @@
 | **1** | **Coordination Compounds** | Chemistry | `chem-17` | **1.9** | 57 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
 | **2** | **Three-Dimensional Geometry** | Maths | `math-26` | **1.8** | 58 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **105** |
 | **3** | **Matrices & Determinants** | Maths | `math-09` | **1.7** | 58 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
-| 4 | Sequences & Series | Maths | `math-06` | 1.7 | 57 / 58 | Big (100–150) | Queued (Next) | 7 |
-| 5 | Some Basic Principles of Organic Chemistry (GOC) | Chemistry | `chem-20`, `chem-21` | 1.7 | 53 / 58 | Big (100–150) | Queued | 14 |
+| 4 | Sequences & Series | Maths | `math-06` | 1.7 | 57 / 58 | Big (100–150) | Built & Verified (Queued after 4 Priority Units) | 7 |
+| 5 | Some Basic Principles of Organic Chemistry (GOC) | Chemistry | `chem-20`, `chem-21` | 1.7 | 53 / 58 | Big (100–150) | Queued (Next) | 14 |
 | 6 | Optics (Ray & Wave Optics) | Physics | `phy-23`, `phy-24` | 1.6+ | 55 / 58 | Big (100–150) | Queued | 14 |
 | 7 | Current Electricity | Physics | `phy-17` | 1.6 | 50 / 58 | Big (100–150) | Queued | 7 |
 | 8 | Chemical Bonding & Molecular Structure | Chemistry | `chem-04` | 1.5 | 54 / 58 | Big (100–150) | Queued | 7 |
@@ -45,7 +45,7 @@
 | 22 | Chemical Kinetics | Chemistry | `chem-13` | 1.1 | 51 / 58 | Big (100–150) | Queued | 7 |
 | 23 | Biomolecules | Chemistry | `chem-28` | 1.1 | 50 / 58 | Small (50–75) | Queued | 7 |
 | 24 | Thermodynamics (Physics) | Physics | `phy-12` | 1.1 | 49 / 58 | Big (100–150) | Queued | 7 |
-| 25 | Electronic Devices (Semiconductors) | Physics | `phy-28` | 1.1 | 48 / 58 | Small (50–75) | Queued | 7 |
+| **25** | **Electronic Devices (Semiconductors)** *(User Priority #2)* | Physics | `phy-30` | **1.1** | 48 / 58 | Small (50–75) | **COMPLETED & VERIFIED** | **92** |
 | 26 | Atomic Structure (Chemistry) | Chemistry | `chem-02` | 1.1 | 48 / 58 | Big (100–150) | Queued | 7 |
 | 27 | Equilibrium (Chemical & Ionic) | Chemistry | `chem-06`, `chem-07` | 1.1 | 47 / 58 | Big (100–150) | Queued | 14 |
 | 28 | Organic Compounds Containing Oxygen (Alcohols, Phenols, Ethers, Aldehydes, Ketones, Carboxylic Acids) | Chemistry | `chem-24`, `chem-25`, `chem-26` | 1.1+ | 47 / 58 | Big (100–150) | Queued | 21 |
@@ -57,7 +57,7 @@
 | 34 | Kinetic Theory of Gases | Physics | `phy-12` | 0.9 | 42 / 58 | Small (50–75) | Queued | 7 |
 | 35 | Oscillations & Waves | Physics | `phy-13`, `phy-14` | 0.9 | 42 / 58 | Big (100–150) | Queued | 14 |
 | 36 | Electromagnetic Induction & Alternating Currents | Physics | `phy-20`, `phy-21` | 1.0 | 44 / 58 | Big (100–150) | Queued | 14 |
-| 37 | Electromagnetic Waves | Physics | `phy-22` | 0.8 | 41 / 58 | Small (50–75) | Queued | 7 |
+| **37** | **Electromagnetic Waves** *(User Priority #1)* | Physics | `phy-24` | **0.8** | 41 / 58 | Small (50–75) | **COMPLETED & VERIFIED** | **70** |
 | 38 | Dual Nature of Matter & Radiation | Physics | `phy-25` | 0.9 | 43 / 58 | Small (50–75) | Queued | 7 |
 | 39 | Atoms & Nuclei | Physics | `phy-26`, `phy-27` | 1.0 | 46 / 58 | Big (100–150) | Queued | 14 |
 | 40 | Experimental Skills (Physics) | Physics | `phy-01` (expanded) | 0.8 | 40 / 58 | Small (50–75) | Queued | 0 |
@@ -134,6 +134,35 @@
 | 3.8 | Area of Triangle, Collinearity & Line Equation Using Determinants | 6 | Complete |
 | | **Total (`math-09`)** | **110** | **100% Covered** |
 
+### Priority #1. Electromagnetic Waves (`phy-24`) — **70 Cards (COMPLETED & PYTHON-VERIFIED)**
+- **Research File:** `research/electromagnetic-waves.md`
+- **Card Type Breakdown:** Formula (10) · Concept (11) · Problem / PYQ (40 — 57.1%, including 36 verified 2024–2026 shift-tagged PYQs) · Exception / Trap (6) · Diagram (3 inline SVGs)
+
+| # | Official NTA Sub-Topic | Card Count | Status |
+|---:|---|---:|---|
+| EM.1 | Displacement Current & Maxwell's Equations | 12 | Complete |
+| EM.2 | Plane EM Wave Equations, $E/B = c$, Phase & Direction ($\vec{E} \times \vec{B}$) | 15 | Complete |
+| EM.3 | EM Wave Speed, Refractive Index & Media ($\mu_r, \varepsilon_r$) | 10 | Complete |
+| EM.4 | Energy Density ($u_E = u_B$), Intensity & Poynting Vector ($\vec{S}$) | 12 | Complete |
+| EM.5 | Radiation Pressure & Momentum Transfer ($I/c$ vs $2I/c$) | 10 | Complete |
+| EM.6 | Electromagnetic Spectrum (Wavelengths, Frequencies, Sources & Uses) | 11 | Complete |
+| | **Total (`phy-24`)** | **70** | **100% Covered** |
+
+### Priority #2. Semiconductors, Logic Gates & Experimental Skills (`phy-30`) — **92 Cards (COMPLETED & PYTHON-VERIFIED)**
+- **Research File:** `research/semiconductors.md`
+- **Syllabus Note:** Junction transistors (BJT), amplifiers & oscillators excluded per official NTA JEE Main 2024–2027 syllabus; 100% focused on Energy Bands, p–n Diodes, Rectifiers, Zener Regulators, LED/Photodiode/Solar Cell, Logic Gates & Diode Lab Skills.
+- **Card Type Breakdown:** Formula (9) · Concept (20) · Problem / PYQ (48 — 52.2%, including 30 verified 2024–2026 shift-tagged PYQs) · Exception / Trap (11) · Diagram (4 inline SVGs)
+
+| # | Official NTA Sub-Topic | Card Count | Status |
+|---:|---|---:|---|
+| SC.1 | Energy Bands, Intrinsic & Extrinsic Semiconductors | 14 | Complete |
+| SC.2 | p–n Junction & Diode Circuits | 18 | Complete |
+| SC.3 | Rectifiers & Filters | 10 | Complete |
+| SC.4 | Zener Diode & Voltage Regulator | 12 | Complete |
+| SC.5 | Special Diodes: LED, Photodiode & Solar Cell | 12 | Complete |
+| SC.6 | Logic Gates & Boolean Algebra | 20 | Complete |
+| SC.7 | Experimental Skills: Diode & Zener Lab | 6 | Complete |
+| | **Total (`phy-30`)** | **92** | **100% Covered** |
 
 ---
 
@@ -154,11 +183,11 @@
 12. **Current Electricity** (`phy-17`): Drift velocity, Ohm's law, temperature dependence of resistivity, Kirchhoff's laws, Wheatstone bridge, metre bridge, cells & internal resistance.
 13. **Magnetic Effects of Current & Magnetism** (`phy-18`, `phy-19`): Biot-Savart law, Ampere's law, Lorentz force, moving-coil galvanometer (ammeter/voltmeter), magnetic dipole, para/dia/ferromagnetism.
 14. **Electromagnetic Induction & Alternating Currents** (`phy-20`, `phy-21`): Faraday's & Lenz's laws, motional EMF, self/mutual inductance, AC peak/RMS, LCR series resonance, power factor, transformers.
-15. **Electromagnetic Waves** (`phy-22`): Displacement current, EM wave properties & transverse nature, EM spectrum & applications.
+15. **Electromagnetic Waves** (`phy-24`): **COMPLETED (70 cards — see detailed table above).**
 16. **Optics** (`phy-23`, `phy-24`): Spherical mirrors, refraction, TIR, prisms, thin lenses, optical instruments; Huygens' principle, YDSE, single-slit diffraction, polarisation (Brewster's law, Malus's law).
 17. **Dual Nature of Matter & Radiation** (`phy-25`): Photoelectric effect, Einstein's equation, de Broglie wavelength.
 18. **Atoms & Nuclei** (`phy-26`, `phy-27`): Rutherford & Bohr models, hydrogen spectrum; nuclear radius, mass defect, binding energy per nucleon, fission & fusion.
-19. **Electronic Devices** (`phy-28`): Energy bands, intrinsic/extrinsic semiconductors, $p$-$n$ junction diode, rectifiers, Zener diode, LED/photodiode/solar cell, logic gates.
+19. **Electronic Devices** (`phy-30`): **COMPLETED (92 cards — see detailed table above).**
 20. **Experimental Skills** (`phy-01` expanded): Vernier callipers, screw gauge, simple pendulum, metre scale, Young's modulus, surface tension, viscosity, speed of sound, specific heat, resistivity/metre bridge, galvanometer figure of merit, focal length & prism deviation, diode characteristics.
 
 ### Chemistry (20 NTA Units)
