@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JEE Vault — Complete JEE Main 2027 &amp; Advanced Flashcard Revision Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand + Mobile Sidebar Trigger -->
+      <div class="flex items-center gap-2.5 min-w-0">
+        <button id="mobile-sidebar-btn" type="button" class="lg:hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Toggle chapter menu">
+          <i data-lucide="panel-left" class="w-5 h-5"></i>
+        </button>
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-600 text-white flex items-center justify-center shadow-sm shrink-0">
+          <i data-lucide="layers" class="w-5 h-5"></i>
+        </div>
+        <div class="leading-tight truncate">
+          <div class="font-extrabold tracking-tight text-base sm:text-lg text-slate-900 dark:text-white flex items-center gap-1.5">
+            <span>JEE Vault</span>
+            <span class="hidden sm:inline-flex text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded-md bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800">2027 Edition</span>
+          </div>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:block">87 Chapters · 609 Complete Revision Cards · 24 Books</p>
+        </div>
+      </div>
+
+      <!-- Center View Tabs -->
+      <nav class="hidden md:flex items-center bg-slate-100/90 dark:bg-slate-800/80 p-1 rounded-xl border border-slate-200/60 dark:border-slate-700/60" aria-label="Primary Views">
+        <button data-view="study" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all flex items-center gap-1.5">
+          <i data-lucide="zap" class="w-4 h-4"></i> Study Deck
+        </button>
+        <button data-view="chapters" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all flex items-center gap-1.5">
+          <i data-lucide="map" class="w-4 h-4"></i> A–Z Chapters
+        </button>
+        <button data-view="books" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all flex items-center gap-1.5">
+          <i data-lucide="book-open" class="w-4 h-4"></i> Books
+        </button>
+        <button data-view="analytics" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all flex items-center gap-1.5">
+          <i data-lucide="bar-chart-3" class="w-4 h-4"></i> Analytics
+        </button>
+      </nav>
+
+      <!-- Right Utility Controls -->
+      <div class="flex items-center gap-2 shrink-0">
+        <!-- Daily Sprint Pill -->
+        <div id="sprint-pill" class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200/80 dark:border-emerald-800/70 text-emerald-700 dark:text-emerald-300 text-xs font-semibold" title="Daily revision sprint target (25 cards/day)">
+          <i data-lucide="flame" class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400"></i>
+          <span id="sprint-count-text">0 / 25 Today</span>
+        </div>
+
+        <!-- Add Custom Card -->
+        <button id="open-add-card-btn" type="button" class="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors flex items-center gap-1.5">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">Add Card</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button id="theme-toggle-btn" type="button" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors" aria-label="Toggle dark mode" title="Toggle Light/Dark Theme">
+          <i id="theme-icon" data-lucide="moon" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Bar -->
+    <div class="md:hidden border-t border-slate-200/70 dark:border-slate-800/70 px-3 py-2 flex items-center justify-between gap-1 overflow-x-auto">
+      <button data-view="study" class="nav-tab flex-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap text-center">Study</button>
+      <button data-view="chapters" class="nav-tab flex-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap text-center">Chapters</button>
+      <button data-view="books" class="nav-tab flex-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap text-center">Books</button>
+      <button data-view="analytics" class="nav-tab flex-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap text-center">Analytics</button>
+    </div>
+  </header>
+
+  <!-- Mobile Sidebar Backdrop -->
+  <div id="mobile-sidebar-backdrop" class="fixed inset-0 z-40 bg-slate-900/50 backdrop-blur-xs hidden lg:hidden"></div>
+
+  <!-- Main Container -->
+  <main class="max-w-[1440px] mx-auto px-4 sm:px-6 py-5">
+
+    <!-- ==================== VIEW 1: STUDY DECK ==================== -->
+    <section id="view-study" class="app-view">
+      <!-- Compact Hero Stats & Quick Actions Strip -->
+      <div id="study-hero-strip" class="mb-5 grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-3.5 flex items-center justify-between">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Active Deck</p>
+            <p id="stat-deck-count" class="text-xl font-extrabold text-slate-900 dark:text-white mt-0.5">609</p>
+          </div>
+          <div class="w-9 h-9 rounded-xl bg-indigo-50 dark:bg-indigo-950/70 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+            <i data-lucide="layers" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-3.5 flex items-center justify-between">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Mastered</p>
+            <p id="stat-mastered-count" class="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-0.5">0 <span class="text-xs font-medium text-slate-400">(0%)</span></p>
+          </div>
+          <div class="w-9 h-9 rounded-xl bg-emerald-50 dark:bg-emerald-950/70 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-3.5 flex items-center justify-between">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Needs Review</p>
+            <p id="stat-review-count" class="text-xl font-extrabold text-amber-600 dark:text-amber-400 mt-0.5">0</p>
+          </div>
+          <div class="w-9 h-9 rounded-xl bg-amber-50 dark:bg-amber-950/70 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+            <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-3.5 flex items-center justify-between gap-2">
+          <div class="min-w-0">
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Smart Queue</p>
+            <button id="quick-weak-btn" type="button" class="mt-1 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:underline flex items-center gap-1">
+              <span>Drill Unseen &amp; Weak</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+          <div class="w-9 h-9 rounded-xl bg-rose-50 dark:bg-rose-950/70 text-rose-600 dark:text-rose-400 flex items-center justify-center shrink-0">
+            <i data-lucide="target" class="w-4 h-4"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Study Workspace: Collapsible Left Chapter Sidebar + Right Flashcard Stage -->
+      <div id="study-workspace" class="grid grid-cols-1 lg:grid-cols-[290px_minmax(0,1fr)] gap-5 items-start">
+
+        <!-- Left Chapter Navigator Sidebar -->
+        <aside id="chapter-sidebar" class="fixed lg:sticky top-0 lg:top-20 left-0 z-50 lg:z-20 h-full lg:h-[calc(100vh-6.5rem)] w-[290px] max-w-[85vw] bg-white dark:bg-slate-900 border-r lg:border border-slate-200/80 dark:border-slate-800 lg:rounded-2xl flex flex-col transform -translate-x-full lg:translate-x-0 transition-transform duration-200 shadow-xl lg:shadow-none">
+          <div class="p-3.5 border-b border-slate-200/80 dark:border-slate-800 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Chapter Navigator</span>
+              <button id="close-mobile-sidebar-btn" type="button" class="lg:hidden p-1 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+                <i data-lucide="x" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <!-- Subject Quick Pills in Sidebar -->
+            <div class="grid grid-cols-4 gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl">
+              <button data-side-subj="All" class="side-subj-btn px-1.5 py-1 rounded-lg text-[11px] font-bold transition-colors">All</button>
+              <button data-side-subj="Physics" class="side-subj-btn px-1.5 py-1 rounded-lg text-[11px] font-bold transition-colors">Phy</button>
+              <button data-side-subj="Chemistry" class="side-subj-btn px-1.5 py-1 rounded-lg text-[11px] font-bold transition-colors">Chem</button>
+              <button data-side-subj="Mathematics" class="side-subj-btn px-1.5 py-1 rounded-lg text-[11px] font-bold transition-colors">Math</button>
+            </div>
+            <!-- Sidebar Search -->
+            <div class="relative">
+              <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+              <input id="sidebar-chapter-search" type="text" placeholder="Jump to chapter..." class="w-full pl-8 pr-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500/40" />
+            </div>
+          </div>
+
+          <!-- Chapter List -->
+          <div id="sidebar-chapter-list" class="flex-1 overflow-y-auto thin-scroll p-2 space-y-1"></div>
+
+          <!-- Sidebar Footer -->
+          <div class="p-3 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
+            <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>Mastered</span>
+            <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-amber-400"></span>In Progress</span>
+            <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>Unseen</span>
+          </div>
+        </aside>
+
+        <!-- Right Study Stage -->
+        <div id="study-stage" class="min-w-0 space-y-4">
+
+          <!-- Filter & Mode Toolbar -->
+          <div id="study-filter-bar" class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-3.5 space-y-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <!-- Search Cards -->
+              <div class="relative flex-1 min-w-[200px]">
+                <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+                <input id="filter-search" type="text" placeholder="Search formulas, reactions, exceptions, or traps..." class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500/40" />
+              </div>
+
+              <!-- Dropdown Filters -->
+              <select id="filter-class" class="px-3 py-2 text-xs font-semibold rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500/40">
+                <option value="All">All Classes</option>
+                <option value="11">Class 11</option>
+                <option value="12">Class 12</option>
+              </select>
+
+              <select id="filter-priority" class="px-3 py-2 text-xs font-semibold rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500/40">
+                <option value="All">All Priorities</option>
+                <option value="High">High ROI</option>
+                <option value="Medium">Medium ROI</option>
+                <option value="Low">Low / Selective</option>
+              </select>
+
+              <select id="filter-status" class="px-3 py-2 text-xs font-semibold rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500/40">
+                <option value="All">All Statuses</option>
+                <option value="unseen">Unseen</option>
+                <option value="weak">Needs Review (Again/Hard)</option>
+                <option value="mastered">Mastered</option>
+                <option value="bookmarked">Bookmarked Only</option>
+              </select>
+
+              <button id="reset-filters-btn" type="button" class="px-3 py-2 text-xs font-semibold rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                Reset
+              </button>
+            </div>
+          </div>
+
+          <!-- Active Deck Control Strip (Always visible even in Focus Mode) -->
+          <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+            <div class="flex items-center gap-2 min-w-0">
+              <span id="active-scope-badge" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 truncate max-w-[260px] sm:max-w-md">All Subjects · All Chapters</span>
+              <span id="deck-position-label" class="text-xs font-semibold text-slate-500 dark:text-slate-400">Card 1 of 609</span>
+            </div>
+
+            <div class="flex items-center gap-1.5">
+              <button id="mode-flip-btn" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-colors flex items-center gap-1.5">
+                <i data-lucide="square-stack" class="w-3.5 h-3.5"></i> Flip
+              </button>
+              <button id="mode-cram-btn" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-colors flex items-center gap-1.5">
+                <i data-lucide="list-checks" class="w-3.5 h-3.5"></i> Cram Sheet
+              </button>
+              <button id="shuffle-deck-btn" type="button" class="p-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800" title="Shuffle Deck (S)">
+                <i data-lucide="shuffle" class="w-3.5 h-3.5"></i>
+              </button>
+              <button id="focus-mode-btn" type="button" class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs font-semibold flex items-center gap-1.5" title="Toggle Distraction-Free Zen Mode (F)">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                <span id="focus-mode-label">Zen Mode</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Progress Track -->
+          <div class="w-full h-1.5 rounded-full bg-slate-200/80 dark:bg-slate-800 overflow-hidden">
+            <div id="deck-progress-bar" class="h-full bg-gradient-to-r from-indigo-500 to-blue-500 transition-all duration-300" style="width: 1%;"></div>
+          </div>
+
+          <!-- FLIP MODE CONTAINER -->
+          <div id="flip-mode-container" class="space-y-4">
+            <!-- 3D Card -->
+            <div class="card-scene">
+              <div id="flashcard-inner" class="card-inner cursor-pointer" role="button" tabindex="0" aria-label="Flip flashcard">
+                <!-- FRONT FACE -->
+                <div class="card-face rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow p-6 sm:p-8">
+                  <div class="flex items-start justify-between gap-3">
+                    <div class="flex flex-wrap items-center gap-1.5">
+                      <span id="card-subject-pill" class="px-2.5 py-1 rounded-lg text-xs font-bold">Physics</span>
+                      <span id="card-chapter-pill" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Chapter</span>
+                      <span id="card-priority-pill" class="px-2 py-1 rounded-lg text-[11px] font-bold">High ROI</span>
+                      <span id="card-status-pill" class="px-2 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-500">Unseen</span>
+                    </div>
+                    <button id="card-bookmark-btn" type="button" class="p-2 rounded-xl text-slate-400 hover:text-amber-500 hover:bg-amber-50 dark:hover:bg-amber-950/40 transition-colors" title="Bookmark card (B)">
+                      <i data-lucide="bookmark" class="w-5 h-5"></i>
+                    </button>
+                  </div>
+
+                  <div class="my-8 flex-1 flex flex-col justify-center">
+                    <p class="text-[11px] font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400 mb-3">Question / Concept Prompt</p>
+                    <h2 id="card-front-text" class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white leading-snug tracking-tight"></h2>
+                  </div>
+
+                  <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+                    <span id="card-meta-info" class="truncate">Class 11 · Weightage 4.0%</span>
+                    <span class="font-semibold text-indigo-600 dark:text-indigo-400 flex items-center gap-1.5 shrink-0">
+                      <span>Tap card or press</span>
+                      <span class="kbd-cap">Space</span>
+                      <span>to reveal</span>
+                    </span>
+                  </div>
+                </div>
+
+                <!-- BACK FACE -->
+                <div class="card-face card-face-back rounded-3xl bg-white dark:bg-slate-900 border-2 border-indigo-200 dark:border-indigo-900/80 shadow-md p-6 sm:p-8">
+                  <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">
+                    <span class="text-[11px] font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
+                      <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Verified Formula &amp; Complete Concept
+                    </span>
+                    <span id="card-back-chapter" class="text-xs font-semibold text-slate-500 dark:text-slate-400 truncate max-w-[240px]"></span>
+                  </div>
+
+                  <div class="my-5 flex-1 flex flex-col justify-center space-y-4">
+                    <div class="rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/70 p-4 sm:p-5">
+                      <p id="card-back-text" class="formula-text text-base sm:text-lg font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line"></p>
+                    </div>
+
+                    <div id="card-trap-box" class="rounded-2xl bg-rose-50/90 dark:bg-rose-950/30 border border-rose-200/80 dark:border-rose-900/70 p-4 flex items-start gap-3">
+                      <i data-lucide="alert-triangle" class="w-4 h-4 text-rose-600 dark:text-rose-400 shrink-0 mt-0.5"></i>
+                      <div class="text-xs sm:text-sm text-rose-900 dark:text-rose-200 leading-relaxed">
+                        <span class="font-bold uppercase tracking-wider text-[11px] text-rose-700 dark:text-rose-300 block mb-0.5">NTA Exam Trap / Common Mistake</span>
+                        <span id="card-trap-text"></span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+                    <span id="card-books-hint" class="truncate"></span>
+                    <span class="shrink-0 font-medium">Press <span class="kbd-cap">Space</span> to flip back</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Navigation & Confidence Rating Controls -->
+            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-3.5 flex flex-col sm:flex-row items-center justify-between gap-3">
+              <div class="flex items-center gap-2 w-full sm:w-auto justify-between sm:justify-start">
+                <button id="prev-card-btn" type="button" class="px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs sm:text-sm font-semibold flex items-center gap-1.5 transition-colors">
+                  <i data-lucide="chevron-left" class="w-4 h-4"></i> Prev
+                </button>
+                <button id="flip-card-btn" type="button" class="px-4 py-2 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 hover:opacity-90 text-xs sm:text-sm font-bold transition-opacity">
+                  Flip Card
+                </button>
+                <button id="next-card-btn" type="button" class="px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs sm:text-sm font-semibold flex items-center gap-1.5 transition-colors">
+                  Next <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+
+              <!-- Confidence Rating Buttons -->
+              <div class="flex items-center gap-2 w-full sm:w-auto justify-center">
+                <button data-rate="again" class="rate-btn flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/50 dark:hover:bg-rose-900/60 text-rose-700 dark:text-rose-300 border border-rose-200/80 dark:border-rose-800/70 text-xs font-bold transition-colors">
+                  1 · Again
+                </button>
+                <button data-rate="hard" class="rate-btn flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/50 dark:hover:bg-amber-900/60 text-amber-700 dark:text-amber-300 border border-amber-200/80 dark:border-amber-800/70 text-xs font-bold transition-colors">
+                  2 · Hard
+                </button>
+                <button data-rate="mastered" class="rate-btn flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-xs transition-colors">
+                  3 · Mastered
+                </button>
+              </div>
+            </div>
+
+            <!-- Subtle Keyboard Shortcuts Hint -->
+            <div class="hidden sm:flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[11px] text-slate-400 dark:text-slate-500 pt-1">
+              <span><span class="kbd-cap">Space</span> Flip</span>
+              <span><span class="kbd-cap">←</span> <span class="kbd-cap">→</span> Navigate</span>
+              <span><span class="kbd-cap">1</span> Again · <span class="kbd-cap">2</span> Hard · <span class="kbd-cap">3</span> Mastered</span>
+              <span><span class="kbd-cap">B</span> Bookmark</span>
+              <span><span class="kbd-cap">S</span> Shuffle</span>
+              <span><span class="kbd-cap">F</span> Zen Mode</span>
+            </div>
+          </div>
+
+          <!-- CRAM SHEET MODE CONTAINER -->
+          <div id="cram-mode-container" class="hidden space-y-3"></div>
+
+          <!-- EMPTY STATE -->
+          <div id="empty-deck-state" class="hidden rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-12 text-center space-y-3">
+            <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-400 mx-auto flex items-center justify-center">
+              <i data-lucide="filter-x" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white">No flashcards match these filters</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 max-w-md mx-auto">Try clearing your search query or switching back to all chapters and statuses.</p>
+            <button id="empty-reset-btn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold">Reset All Filters</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: A-Z CHAPTERS ATLAS ==================== -->
+    <section id="view-chapters" class="app-view hidden space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h1 class="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">A–Z JEE 2027 Syllabus Atlas</h1>
+          <p class="text-sm text-slate-500 dark:text-slate-400">All 87 chapters across Physics, Chemistry &amp; Mathematics with NTA PYQ weightage, book sequence, and chapter mastery.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <input id="atlas-search" type="text" placeholder="Filter chapters..." class="px-3.5 py-2 text-sm rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500/40" />
+          <select id="atlas-subject" class="px-3 py-2 text-sm font-semibold rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
+            <option value="All">All Subjects (87)</option>
+            <option value="Physics">Physics (30)</option>
+            <option value="Chemistry">Chemistry (29)</option>
+            <option value="Mathematics">Mathematics (28)</option>
+          </select>
+          <select id="atlas-priority" class="px-3 py-2 text-sm font-semibold rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
+            <option value="All">All Priorities</option>
+            <option value="High">High ROI</option>
+            <option value="Medium">Medium ROI</option>
+            <option value="Low">Low / Selective</option>
+          </select>
+        </div>
+      </div>
+      <div id="atlas-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- ==================== VIEW 3: REFERENCE BOOKS ANALYZER ==================== -->
+    <section id="view-books" class="app-view hidden space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h1 class="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">Reference Books Analyzer</h1>
+          <p class="text-sm text-slate-500 dark:text-slate-400">24 standard JEE Main &amp; Advanced books—what each shines at, and the exact traps to avoid.</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <select id="books-subject" class="px-3 py-2 text-sm font-semibold rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
+            <option value="All">All Subjects (24)</option>
+            <option value="Physics">Physics (8)</option>
+            <option value="Chemistry">Chemistry (8)</option>
+            <option value="Mathematics">Mathematics (8)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Study Stack Profiles -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5" id="study-stacks-grid"></div>
+
+      <!-- Books Grid -->
+      <div id="books-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- ==================== VIEW 4: ANALYTICS & BACKUP ==================== -->
+    <section id="view-analytics" class="app-view hidden space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h1 class="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">Revision Analytics &amp; Backup</h1>
+          <p class="text-sm text-slate-500 dark:text-slate-400">Track subject readiness, high-weightage coverage, and export/import your progress JSON anytime.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="export-progress-btn" type="button" class="px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-1.5">
+            <i data-lucide="download" class="w-4 h-4"></i> Export JSON
+          </button>
+          <label class="px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-1.5 cursor-pointer">
+            <i data-lucide="upload" class="w-4 h-4"></i> Import JSON
+            <input id="import-progress-input" type="file" accept=".json" class="hidden" />
+          </label>
+          <button id="open-reset-modal-btn" type="button" class="px-3.5 py-2 rounded-xl bg-rose-50 dark:bg-rose-950/50 border border-rose-200 dark:border-rose-800 text-rose-700 dark:text-rose-300 text-xs sm:text-sm font-semibold hover:bg-rose-100 dark:hover:bg-rose-900/50">
+            Reset Progress
+          </button>
+        </div>
+      </div>
+
+      <!-- Subject Readiness Cards -->
+      <div id="analytics-subject-cards" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+
+      <!-- Charts Row -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5">
+          <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-4">Card Status by Subject</h3>
+          <div class="relative h-72">
+            <canvas id="chart-subject-mastery"></canvas>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5">
+          <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-4">Overall Revision Distribution</h3>
+          <div class="relative h-72">
+            <canvas id="chart-overall-doughnut"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5">
+        <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-4">Top 12 Highest-Weightage Chapters (JEE Main PYQ %)</h3>
+        <div class="relative h-72">
+          <canvas id="chart-top-weightage"></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== MODAL: ADD CUSTOM FLASHCARD ==================== -->
+  <div id="add-card-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-xs p-4">
+    <div class="w-full max-w-lg rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="text-lg font-extrabold text-slate-900 dark:text-white">Add Custom Flashcard</h2>
+        <button id="close-add-card-btn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <form id="add-card-form" class="space-y-3.5">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Subject</label>
+            <select id="custom-subject" class="w-full px-3 py-2 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+              <option value="Physics">Physics</option>
+              <option value="Chemistry">Chemistry</option>
+              <option value="Mathematics">Mathematics</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Chapter</label>
+            <select id="custom-chapter" class="w-full px-3 py-2 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700"></select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Question / Prompt (Front)</label>
+          <textarea id="custom-q" rows="2" required placeholder="e.g., Condition for pure rolling on an incline of angle θ?" class="w-full px-3 py-2 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700"></textarea>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Formula / Complete Answer (Back)</label>
+          <textarea id="custom-a" rows="3" required placeholder="e.g., μ_s ≥ tanθ / (1 + mR²/I_cm)..." class="w-full px-3 py-2 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700"></textarea>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">NTA Exam Trap / Note (Optional)</label>
+          <input id="custom-trap" type="text" placeholder="e.g., Friction is static, NOT μN, unless at the slipping verge." class="w-full px-3 py-2 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700" />
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button id="cancel-add-card-btn" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold">Save Card</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: CONFIRM RESET ==================== -->
+  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-xs p-4">
+    <div class="w-full max-w-sm rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl p-6 space-y-4">
+      <h2 class="text-lg font-extrabold text-slate-900 dark:text-white">Reset All Progress?</h2>
+      <p class="text-sm text-slate-600 dark:text-slate-400">This clears your card ratings, bookmarks, and daily sprint counter. Your custom cards stay intact unless you export and clear storage.</p>
+      <div class="flex justify-end gap-2">
+        <button id="cancel-reset-btn" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">Cancel</button>
+        <button id="confirm-reset-btn" type="button" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-bold">Yes, Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 space-y-2 pointer-events-none"></div>
+
+  <!-- Modular Data Modules (easy to edit individually!) -->
+  <script src="data/physics.js"></script>
+  <script src="data/chemistry.js"></script>
+  <script src="data/maths.js"></script>
+  <!-- App Controller -->
+  <script src="js/app.js"></script>
+</body>
+</html>
