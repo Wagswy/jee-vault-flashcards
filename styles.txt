@@ -1,0 +1,192 @@
+/* JEE Vault v3 — Uncluttered Modern Study UI (Dark Default + Light Mode + KaTeX Safe) */
+:root {
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --border-subtle: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  /* One accent color per subject */
+  --phy: #2563eb;
+  --chem: #059669;
+  --math: #7c3aed;
+}
+
+html.dark {
+  --bg-page: #0a0f1a;
+  --bg-surface: #111827;
+  --bg-subtle: #1e293b;
+  --border-subtle: #1f2937;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --phy: #3b82f6;
+  --chem: #10b981;
+  --math: #8b5cf6;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ==================== LARGE STUDY CARD & SWIPE ==================== */
+.study-card-shell {
+  position: relative;
+  touch-action: pan-y;
+  user-select: none;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+  will-change: transform;
+}
+
+.study-card-shell.is-dragging {
+  transition: none;
+}
+
+.study-card-shell.swipe-out-right {
+  transform: translateX(115%) rotate(8deg);
+  opacity: 0;
+}
+
+.study-card-shell.swipe-out-left {
+  transform: translateX(-115%) rotate(-8deg);
+  opacity: 0;
+}
+
+/* Swipe Feedback Stamp */
+.swipe-stamp {
+  position: absolute;
+  top: 1.25rem;
+  z-index: 20;
+  padding: 0.35rem 0.85rem;
+  border-radius: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+}
+
+.swipe-stamp-know {
+  left: 1.25rem;
+  background: rgba(16, 185, 129, 0.16);
+  color: #10b981;
+  border: 2px solid #10b981;
+}
+
+.swipe-stamp-revise {
+  right: 1.25rem;
+  background: rgba(245, 158, 11, 0.16);
+  color: #f59e0b;
+  border: 2px solid #f59e0b;
+}
+
+/* ==================== KATEX & OVERFLOW SAFETY ==================== */
+.card-rich-body {
+  overflow-wrap: break-word;
+  word-break: break-word;
+  line-height: 1.78;
+}
+
+.card-rich-body p {
+  margin: 0 0 0.75rem 0;
+}
+
+.card-rich-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* Prevent KaTeX display & inline math from ever spilling off phone/tablet screens */
+.katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 0.25rem;
+  margin: 0.65rem 0 !important;
+  -webkit-overflow-scrolling: touch;
+}
+
+.katex-display > .katex {
+  max-width: 100%;
+  white-space: nowrap;
+}
+
+.katex {
+  font-size: 1.04em;
+}
+
+/* Styled fallback superscripts/subscripts for legacy non-LaTeX cards */
+.sci-sup,
+.sci-sub {
+  font-size: 0.72em;
+  line-height: 0;
+  position: relative;
+  font-weight: 600;
+}
+
+.sci-sup {
+  vertical-align: baseline;
+  top: -0.45em;
+  padding-left: 0.03em;
+}
+
+.sci-sub {
+  vertical-align: baseline;
+  bottom: -0.25em;
+  padding-left: 0.02em;
+}
+
+/* Scrollbar polish */
+.thin-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+
+/* Hide scrollbar on horizontal pill strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Toast animation */
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.toast-animate {
+  animation: toastIn 0.2s ease-out forwards;
+}
+
+/* Inline SVG diagram container */
+.card-diagram-box svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}

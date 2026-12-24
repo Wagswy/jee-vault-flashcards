@@ -1,0 +1,164 @@
+# JEE Vault — Official NTA JEE Main 2027 Syllabus Coverage & Priority Tracker
+
+> **Syllabus Reference:** Official NTA JEE Main 2027 syllabus (`jeemain.nta.nic.in`: 20 Physics units, 20 Chemistry units, 14 Mathematics units).  
+> **Weightage Ranking Source:** [RankToCollege — JEE Main Chapter-Wise Weightage (2024–2026, 58 Shifts)](https://www.ranktocollege.com/jee-main-chapter-wise-weightage) (post-2024 syllabus cut).  
+> **Excluded (Removed by NTA):** Solid State, States of Matter, Surface Chemistry, Hydrogen, s-Block Elements, Metallurgy (General Principles & Processes of Isolation), Polymers, Environmental Chemistry, Chemistry in Everyday Life, Communication Systems, Mathematical Induction, Mathematical Reasoning.
+
+---
+
+## Overall Progress
+
+| Metric | Count |
+|---|---|
+| Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
+| Units Fully Researched, Upgraded & Python-Verified | **1 / 54** (#1 Coordination Compounds) |
+| Next Unit on `"continue"` | **#2 Three-Dimensional Geometry** (`math-20` / `math-21`) |
+| Upgraded Cards (Verified) | **110** |
+
+---
+
+## Priority Queue (Ranked by 2024–2026 JEE Main Frequency)
+
+| Rank | Unit | Subject | App ID(s) | Avg Q/Paper (58 Shifts) | Appeared In | Unit Size & Target | Status | Current Cards |
+|---:|---|---|---|---:|---:|---|---|---:|
+| **1** | **Coordination Compounds** | Chemistry | `chem-17` | **1.9** | 57 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
+| 2 | Three-Dimensional Geometry | Maths | `math-20`, `math-21` | 1.8 | 58 / 58 | Big (100–150) | Queued (Next) | 14 |
+| 3 | Matrices & Determinants | Maths | `math-09`, `math-10` | 1.7 | 58 / 58 | Big (100–150) | Queued | 14 |
+| 4 | Sequences & Series | Maths | `math-04` | 1.7 | 57 / 58 | Big (100–150) | Queued | 7 |
+| 5 | Some Basic Principles of Organic Chemistry (GOC) | Chemistry | `chem-20`, `chem-21` | 1.7 | 53 / 58 | Big (100–150) | Queued | 14 |
+| 6 | Optics (Ray & Wave Optics) | Physics | `phy-23`, `phy-24` | 1.6+ | 55 / 58 | Big (100–150) | Queued | 14 |
+| 7 | Current Electricity | Physics | `phy-17` | 1.6 | 50 / 58 | Big (100–150) | Queued | 7 |
+| 8 | Chemical Bonding & Molecular Structure | Chemistry | `chem-04` | 1.5 | 54 / 58 | Big (100–150) | Queued | 7 |
+| 9 | Electrostatics | Physics | `phy-15`, `phy-16` | 1.5 | 53 / 58 | Big (100–150) | Queued | 14 |
+| 10 | d- and f-Block Elements | Chemistry | `chem-16` | 1.5 | 51 / 58 | Big (100–150) | Queued | 7 |
+| 11 | Integral Calculus (Indefinite, Definite, Area) | Maths | `math-15`, `math-16`, `math-17` | 1.4+ | 55 / 58 | Big (100–150) | Queued | 21 |
+| 12 | Vector Algebra | Maths | `math-19` | 1.3 | 56 / 58 | Big (100–150) | Queued | 7 |
+| 13 | Differential Equations | Maths | `math-18` | 1.3 | 55 / 58 | Big (100–150) | Queued | 7 |
+| 14 | Rotational Motion | Physics | `phy-07` | 1.3 | 51 / 58 | Big (100–150) | Queued | 7 |
+| 15 | Hydrocarbons | Chemistry | `chem-22` | 1.3 | 48 / 58 | Big (100–150) | Queued | 7 |
+| 16 | Chemical Thermodynamics | Chemistry | `chem-05` | 1.2 | 57 / 58 | Big (100–150) | Queued | 7 |
+| 17 | Classification of Elements & Periodicity | Chemistry | `chem-14` | 1.2 | 55 / 58 | Small (50–75) | Queued | 7 |
+| 18 | Redox Reactions & Electrochemistry | Chemistry | `chem-09`, `chem-12` | 1.2 | 54 / 58 | Big (100–150) | Queued | 14 |
+| 19 | Units & Measurements | Physics | `phy-01` | 1.2 | 49 / 58 | Small (50–75) | Queued | 7 |
+| 20 | Magnetic Effects of Current & Magnetism | Physics | `phy-18`, `phy-19` | 1.2 | 49 / 58 | Big (100–150) | Queued | 14 |
+| 21 | Solutions | Chemistry | `chem-08` | 1.1 | 52 / 58 | Big (100–150) | Queued | 7 |
+| 22 | Chemical Kinetics | Chemistry | `chem-13` | 1.1 | 51 / 58 | Big (100–150) | Queued | 7 |
+| 23 | Biomolecules | Chemistry | `chem-28` | 1.1 | 50 / 58 | Small (50–75) | Queued | 7 |
+| 24 | Thermodynamics (Physics) | Physics | `phy-12` | 1.1 | 49 / 58 | Big (100–150) | Queued | 7 |
+| 25 | Electronic Devices (Semiconductors) | Physics | `phy-28` | 1.1 | 48 / 58 | Small (50–75) | Queued | 7 |
+| 26 | Atomic Structure (Chemistry) | Chemistry | `chem-02` | 1.1 | 48 / 58 | Big (100–150) | Queued | 7 |
+| 27 | Equilibrium (Chemical & Ionic) | Chemistry | `chem-06`, `chem-07` | 1.1 | 47 / 58 | Big (100–150) | Queued | 14 |
+| 28 | Organic Compounds Containing Oxygen (Alcohols, Phenols, Ethers, Aldehydes, Ketones, Carboxylic Acids) | Chemistry | `chem-24`, `chem-25`, `chem-26` | 1.1+ | 47 / 58 | Big (100–150) | Queued | 21 |
+| 29 | Kinematics | Physics | `phy-02`, `phy-03` | 1.0 | 46 / 58 | Big (100–150) | Queued | 14 |
+| 30 | Laws of Motion | Physics | `phy-04` | 1.0 | 45 / 58 | Big (100–150) | Queued | 7 |
+| 31 | Work, Energy & Power | Physics | `phy-05`, `phy-06` | 1.0 | 45 / 58 | Big (100–150) | Queued | 14 |
+| 32 | Gravitation | Physics | `phy-08` | 1.0 | 44 / 58 | Small (50–75) | Queued | 7 |
+| 33 | Properties of Solids & Liquids | Physics | `phy-09`, `phy-10`, `phy-11` | 1.0 | 44 / 58 | Big (100–150) | Queued | 21 |
+| 34 | Kinetic Theory of Gases | Physics | `phy-12` | 0.9 | 42 / 58 | Small (50–75) | Queued | 7 |
+| 35 | Oscillations & Waves | Physics | `phy-13`, `phy-14` | 0.9 | 42 / 58 | Big (100–150) | Queued | 14 |
+| 36 | Electromagnetic Induction & Alternating Currents | Physics | `phy-20`, `phy-21` | 1.0 | 44 / 58 | Big (100–150) | Queued | 14 |
+| 37 | Electromagnetic Waves | Physics | `phy-22` | 0.8 | 41 / 58 | Small (50–75) | Queued | 7 |
+| 38 | Dual Nature of Matter & Radiation | Physics | `phy-25` | 0.9 | 43 / 58 | Small (50–75) | Queued | 7 |
+| 39 | Atoms & Nuclei | Physics | `phy-26`, `phy-27` | 1.0 | 46 / 58 | Big (100–150) | Queued | 14 |
+| 40 | Experimental Skills (Physics) | Physics | `phy-01` (expanded) | 0.8 | 40 / 58 | Small (50–75) | Queued | 0 |
+| 41 | Some Basic Concepts in Chemistry (Mole Concept) | Chemistry | `chem-01` | 1.0 | 45 / 58 | Small (50–75) | Queued | 7 |
+| 42 | p-Block Elements (Groups 13–18 Trends) | Chemistry | `chem-15` | 0.9 | 43 / 58 | Big (100–150) | Queued | 7 |
+| 43 | Organic Compounds Containing Halogens | Chemistry | `chem-23` | 0.9 | 42 / 58 | Small (50–75) | Queued | 7 |
+| 44 | Organic Compounds Containing Nitrogen (Amines) | Chemistry | `chem-27` | 0.9 | 41 / 58 | Small (50–75) | Queued | 7 |
+| 45 | Principles Related to Practical Chemistry | Chemistry | `chem-29` | 0.9 | 40 / 58 | Small (50–75) | Queued | 7 |
+| 46 | Sets, Relations & Functions | Maths | `math-01`, `math-02` | 1.0 | 46 / 58 | Big (100–150) | Queued | 14 |
+| 47 | Complex Numbers & Quadratic Equations | Maths | `math-03`, `math-05` | 1.0 | 45 / 58 | Big (100–150) | Queued | 14 |
+| 48 | Permutations & Combinations | Maths | `math-06` | 1.0 | 44 / 58 | Small (50–75) | Queued | 7 |
+| 49 | Binomial Theorem & Its Simple Applications | Maths | `math-07` | 1.0 | 44 / 58 | Small (50–75) | Queued | 7 |
+| 50 | Limit, Continuity & Differentiability | Maths | `math-11`, `math-12`, `math-13`, `math-14` | 1.2 | 50 / 58 | Big (100–150) | Queued | 28 |
+| 51 | Coordinate Geometry (Straight Lines, Circles, Conics) | Maths | `math-22`, `math-23`, `math-24`, `math-25`, `math-26` | 1.2 | 52 / 58 | Big (100–150) | Queued | 35 |
+| 52 | Statistics & Probability | Maths | `math-08`, `math-27` | 1.1 | 49 / 58 | Big (100–150) | Queued | 14 |
+| 53 | Trigonometry | Maths | `math-28`, `math-29` | 0.9 | 43 / 58 | Small (50–75) | Queued | 14 |
+| 54 | Purification & Characterisation of Organic Compounds | Chemistry | `chem-29` | 0.8 | 38 / 58 | Small (50–75) | Queued | 7 |
+
+---
+
+## Detailed Sub-Topic Coverage — Completed Units
+
+### #1. Coordination Compounds (`chem-17`) — **110 Cards (COMPLETED & PYTHON-VERIFIED)**
+- **Research File:** `research/coordination-compounds.md`
+- **Card Type Breakdown:** Formula (6) · Concept (31) · Problem / PYQ (50 — 45.5%, including 36 verified 2024–2026 shift-tagged PYQs) · Exception / Trap (15) · Reaction (4) · Diagram (4 inline SVGs)
+
+| # | Official NTA Sub-Topic | Card Count | Status |
+|---:|---|---:|---|
+| 1.1 | Werner's Theory (Primary vs Secondary Valency, Ionisation, AgCl/Conductivity) | 11 | Complete |
+| 1.2 | Double Salts vs Coordination Compounds & Key Definitions (Coordination Sphere, CN, Oxidation Number, Homoleptic/Heteroleptic) | 8 | Complete |
+| 1.3 | Ligands: Denticity, Chelation, Ambidentate, Flexidentate & Chelate Effect | 10 | Complete |
+| 1.4 | IUPAC Nomenclature of Mononuclear Coordination Compounds (2005 Rules) | 10 | Complete |
+| 1.5 | Structural Isomerism (Ionisation, Hydrate/Solvate, Linkage, Coordination) | 9 | Complete |
+| 1.6 | Stereoisomerism (Geometrical & Optical Isomerism in CN=4 & CN=6, Chirality) | 13 | Complete |
+| 1.7 | Valence Bond Theory (VBT), Hybridisation, Inner/Outer Orbital Complexes & Spin-Only Magnetic Moment ($\mu$) | 13 | Complete |
+| 1.8 | Crystal Field Theory (CFT): Octahedral & Tetrahedral Splitting, Spectrochemical Series, CFSE, High-Spin vs Low-Spin | 16 | Complete |
+| 1.9 | Colour of Coordination Compounds, Complementary Colours & Jahn–Teller Distortion | 6 | Complete |
+| 1.10 | Bonding in Metal Carbonyls (Synergic $\sigma/\pi$ Bonding, Bridging CO, EAN Rule) | 7 | Complete |
+| 1.11 | Stability of Coordination Compounds & Biological, Analytical, Medicinal & Industrial Applications (DMG, EDTA, Brown Ring, Cisplatin, Chlorophyll/Haemoglobin/Vitamin B12) | 7 | Complete |
+| | **Total (`chem-17`)** | **110** | **100% Covered** |
+
+---
+
+## Sub-Topic Checklists — Queued Units (To Be Populated Unit-by-Unit)
+
+### Physics (20 NTA Units)
+1. **Units & Measurements** (`phy-01`): SI units, dimensional analysis, significant figures, errors & propagation, Vernier callipers, screw gauge.
+2. **Kinematics** (`phy-02`, `phy-03`): Frame of reference, 1D motion, $v$-$t$/$x$-$t$ graphs, relative velocity, projectile motion, uniform circular motion.
+3. **Laws of Motion** (`phy-04`): Newton's laws, impulse, momentum conservation, equilibrium, static/kinetic friction, banking of roads, dynamics of circular motion.
+4. **Work, Energy & Power** (`phy-05`, `phy-06`): Work by constant/variable force, work-energy theorem, conservative forces, potential energy, vertical circular motion, elastic/inelastic collisions.
+5. **Rotational Motion** (`phy-07`): Centre of mass, torque, angular momentum conservation, moment of inertia (parallel/perpendicular axes), rolling without slipping.
+6. **Gravitation** (`phy-08`): Universal law, variation of $g$, gravitational potential & energy, Kepler's laws, orbital & escape velocity, satellites.
+7. **Properties of Solids & Liquids** (`phy-09`–`phy-11`): Elasticity (Young/Bulk/Shear), pressure, Pascal's law, viscosity, Stokes' law, Bernoulli's principle, surface tension, capillarity, thermal expansion, calorimetry, heat transfer (conduction, Newton's law of cooling).
+8. **Thermodynamics** (`phy-12`): Zeroth, First & Second laws, isothermal/adiabatic/isobaric/isochoric processes, reversible/irreversible processes.
+9. **Kinetic Theory of Gases** (`phy-12`): Equation of state, RMS/average/most probable speeds, degrees of freedom, equipartition of energy, specific heats, mean free path.
+10. **Oscillations & Waves** (`phy-13`, `phy-14`): SHM equations, spring-block & simple pendulum, energy in SHM, travelling waves, superposition, standing waves, organ pipes, beats.
+11. **Electrostatics** (`phy-15`, `phy-16`): Coulomb's law, electric field & dipoles, Gauss's law, electric potential & energy, conductors, capacitors & dielectrics.
+12. **Current Electricity** (`phy-17`): Drift velocity, Ohm's law, temperature dependence of resistivity, Kirchhoff's laws, Wheatstone bridge, metre bridge, cells & internal resistance.
+13. **Magnetic Effects of Current & Magnetism** (`phy-18`, `phy-19`): Biot-Savart law, Ampere's law, Lorentz force, moving-coil galvanometer (ammeter/voltmeter), magnetic dipole, para/dia/ferromagnetism.
+14. **Electromagnetic Induction & Alternating Currents** (`phy-20`, `phy-21`): Faraday's & Lenz's laws, motional EMF, self/mutual inductance, AC peak/RMS, LCR series resonance, power factor, transformers.
+15. **Electromagnetic Waves** (`phy-22`): Displacement current, EM wave properties & transverse nature, EM spectrum & applications.
+16. **Optics** (`phy-23`, `phy-24`): Spherical mirrors, refraction, TIR, prisms, thin lenses, optical instruments; Huygens' principle, YDSE, single-slit diffraction, polarisation (Brewster's law, Malus's law).
+17. **Dual Nature of Matter & Radiation** (`phy-25`): Photoelectric effect, Einstein's equation, de Broglie wavelength.
+18. **Atoms & Nuclei** (`phy-26`, `phy-27`): Rutherford & Bohr models, hydrogen spectrum; nuclear radius, mass defect, binding energy per nucleon, fission & fusion.
+19. **Electronic Devices** (`phy-28`): Energy bands, intrinsic/extrinsic semiconductors, $p$-$n$ junction diode, rectifiers, Zener diode, LED/photodiode/solar cell, logic gates.
+20. **Experimental Skills** (`phy-01` expanded): Vernier callipers, screw gauge, simple pendulum, metre scale, Young's modulus, surface tension, viscosity, speed of sound, specific heat, resistivity/metre bridge, galvanometer figure of merit, focal length & prism deviation, diode characteristics.
+
+### Chemistry (20 NTA Units)
+1. **Some Basic Concepts in Chemistry** (`chem-01`): Mole concept, stoichiometry, limiting reagent, percentage composition, empirical/molecular formula, concentration terms.
+2. **Atomic Structure** (`chem-02`): Bohr model, de Broglie & Heisenberg, quantum numbers, shapes of orbitals, Aufbau/Pauli/Hund rules, electronic configurations.
+3. **Chemical Bonding & Molecular Structure** (`chem-04`): Ionic & covalent bonding, VSEPR, VBT, hybridisation, dipole moment, MOT, hydrogen bonding.
+4. **Chemical Thermodynamics** (`chem-05`): First law, enthalpy, Hess's law, bond enthalpy, Second law, entropy, Gibbs energy & spontaneity.
+5. **Solutions** (`chem-08`): Concentration units, Henry's law, Raoult's law, ideal/non-ideal solutions, colligative properties, van 't Hoff factor.
+6. **Equilibrium** (`chem-06`, `chem-07`): $K_p/K_c$, Le Chatelier's principle; acids/bases, pH, buffers, salt hydrolysis, $K_{sp}$ & common-ion effect.
+7. **Redox Reactions & Electrochemistry** (`chem-09`, `chem-12`): Oxidation numbers, balancing redox; conductance, Kohlrausch's law, Nernst equation, Gibbs energy, Faraday's laws, batteries & fuel cells.
+8. **Chemical Kinetics** (`chem-13`): Rate law, order/molecularity, zero & first-order integrated rates, half-life, Arrhenius equation, collision theory.
+9. **Classification of Elements & Periodicity** (`chem-14`): Modern periodic table, atomic/ionic radii, ionisation enthalpy, electron gain enthalpy, electronegativity, valence.
+10. **p-Block Elements** (`chem-15`): Groups 13–18 general electronic configuration, oxidation states, inert pair effect, anomalous first-element behaviour.
+11. **d- and f-Block Elements** (`chem-16`): Transition metal properties, $\ce{K2Cr2O7}$ & $\ce{KMnO4}$, lanthanoid contraction, actinoids.
+12. **Coordination Compounds** (`chem-17`): **COMPLETED (110 cards — see detailed table above).**
+13. **Purification & Characterisation of Organic Compounds** (`chem-29`): Crystallisation, distillation, chromatography, Lassaigne's test, quantitative estimation (C, H, N, halogens, S, P).
+14. **Some Basic Principles of Organic Chemistry (GOC)** (`chem-20`, `chem-21`): IUPAC naming, structural & stereoisomerism, electronic effects (I, R, M, H), reactive intermediates.
+15. **Hydrocarbons** (`chem-22`): Alkanes, alkenes, alkynes, aromatic hydrocarbons (electrophilic substitution & directing effects).
+16. **Organic Compounds Containing Halogens** (`chem-23`): Preparation, $S_N1/S_N2$, elimination, polyhalogen compounds.
+17. **Organic Compounds Containing Oxygen** (`chem-24`–`chem-26`): Alcohols, phenols, ethers, aldehydes, ketones, carboxylic acids & derivatives.
+18. **Organic Compounds Containing Nitrogen** (`chem-27`): Amines (basicity, preparation, reactions), diazonium salts.
+19. **Biomolecules** (`chem-28`): Carbohydrates, proteins, vitamins, nucleic acids, hormones.
+20. **Principles Related to Practical Chemistry** (`chem-29`): Qualitative salt analysis (cations & anions), functional group tests, enthalpy & titration experiments.
+
+### Mathematics (14 NTA Units)
+1. **Sets, Relations & Functions** (`math-01`, `math-02`): Set operations, equivalence relations, injective/surjective/bijective functions, composition & inverse.
+2. **Complex Numbers & Quadratic Equations** (`math-03`, `math-05`): Argand plane, modulus/argument, triangle inequality; roots, discriminant, relation between roots & coefficients.
+3. **Matrices & Determinants** (`math-09`, `math-10`): Matrix algebra, transpose/symmetric, determinant properties, adjoint, inverse, consistency & solution of linear systems.
+4. **Permutations & Combinations** (`math-06`): Fundamental principle, $P(n,r)$, $C(n,r)$, circular permutations, distributions.
+5. **Binomial Theorem** (`math-07`): General & middle terms, properties of binomial coefficients, simple applications.
+6. **Sequences & Series** (`math-04`): AP, GP, AM-GM inequality, sum of special series.
+7. **Limit, Continuity & Differentiability** (`math-11`–`math-14`): Standard limits, continuity, differentiability, chain/implicit/parametric differentiation, tangents/normals, monotonicity, maxima/minima.
+8. **Integral Calculus** (`math-15`–`math-17`): Indefinite integration (substitution, by parts, partial fractions), definite integral properties (King's/Queen's/Leibniz), area under curves.
+9. **Differential Equations** (`math-18`): Order/degree, variable separable, homogeneous, linear first-order differential equations.
+10. **Coordinate Geometry** (`math-22`–`math-26`): Straight lines, circles, parabola, ellipse, hyperbola (standard forms & chord/tangent properties).
+11. **Three-Dimensional Geometry** (`math-20`, `math-21`): Direction cosines/ratios, line equations, skew lines & shortest distance, angle between lines.
+12. **Vector Algebra** (`math-19`): Addition, scalar & vector products, projection, geometric applications.
+13. **Statistics & Probability** (`math-08`, `math-27`): Mean, median, mode, variance, standard deviation; conditional probability, Bayes' theorem, random variables.
+14. **Trigonometry** (`math-28`, `math-29`): Trigonometric identities, functions, inverse trigonometric functions & principal value branches.
