@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **10 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
-| Next Unit (Priority Queue) | **#6 Optics (`phy-25`, `phy-26`) → #7 Current Electricity (`phy-19`) → #8 Chemical Bonding (`chem-04`)** |
-| Upgraded Cards (Verified) | **966** (110 + 105 + 110 + 110 + 115 + 70 + 70 + 92 + 86 + 98) |
+| Units Fully Researched, Upgraded & Python-Verified | **11 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
+| Next Unit (Priority Queue) | **#7 Current Electricity (`phy-19`) → #8 Chemical Bonding (`chem-04`) → #9 Electrostatics (`phy-17`, `phy-18`)** |
+| Upgraded Cards (Verified) | **1,156** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 70 + 92 + 86 + 98) |
 
 ---
 
@@ -26,8 +26,8 @@
 | **3** | **Matrices & Determinants** | Maths | `math-09` | **1.7** | 58 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
 | **4** | **Sequences & Series** | Maths | `math-06` | **1.7** | 57 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
 | **5** | **GOC & Isomerism (`chem-20`) + Purification & Characterisation (`chem-21`)** | Chemistry | `chem-20`, `chem-21` | **1.7+** | 53 / 58 | Big (115) + Med (70) | **COMPLETED & VERIFIED** | **185** (115 + 70) |
-| 6 | Optics (Ray & Wave Optics) | Physics | `phy-25`, `phy-26` | 1.6+ | 55 / 58 | Big (100–150) | Queued (Next) | 14 |
-| 7 | Current Electricity | Physics | `phy-19` | 1.6 | 50 / 58 | Big (100–150) | Queued | 7 |
+| **6** | **Optics (Ray Optics `phy-25` + Wave Optics `phy-26`)** | Physics | `phy-25`, `phy-26` | **1.6+** | 55 / 58 | Big (110) + Med (80) | **COMPLETED & VERIFIED** | **190** (110 + 80) |
+| 7 | Current Electricity | Physics | `phy-19` | 1.6 | 50 / 58 | Big (100–150) | Queued (Next) | 7 |
 | 8 | Chemical Bonding & Molecular Structure | Chemistry | `chem-04` | 1.5 | 54 / 58 | Big (100–150) | Queued | 7 |
 | 9 | Electrostatics | Physics | `phy-15`, `phy-16` | 1.5 | 53 / 58 | Big (100–150) | Queued | 14 |
 | 10 | d- and f-Block Elements | Chemistry | `chem-16` | 1.5 | 51 / 58 | Big (100–150) | Queued | 7 |
@@ -164,6 +164,34 @@
 | SC.7 | Experimental Skills: Diode & Zener Lab | 6 | Complete |
 | | **Total (`phy-30`)** | **92** | **100% Covered** |
 
+### #6A. Ray Optics & Optical Instruments (`phy-25`) — **110 Cards (COMPLETED & PYTHON-VERIFIED)**
+- **Research File:** `research/ray-optics.md`
+- **Card Type Breakdown:** Formula & Concept (38) · Problem / PYQ (72 — 65.5%, including 63 verified 2024–2026 shift-tagged PYQs) · Inline SVGs (4)
+
+| # | Official NTA Sub-Topic | Card Count | Status |
+|---:|---|---:|---|
+| 25.1 | Plane & Spherical Mirrors, Sign Convention, Magnification & Velocity | 20 | Complete |
+| 25.2 | Refraction at Plane Surfaces, Apparent Depth, Slab Shift & TIR | 18 | Complete |
+| 25.3 | Refraction at Single Spherical Surfaces | 10 | Complete |
+| 25.4 | Thin Lens Formula, Lens Maker's Formula & Liquid Immersion | 20 | Complete |
+| 25.5 | Lens Cutting, Combinations & Silvered Lenses | 14 | Complete |
+| 25.6 | Refraction & Dispersion through Prisms (Minimum Deviation & Grazing TIR) | 18 | Complete |
+| 25.7 | Optical Instruments (Simple/Compound Microscope & Astronomical Telescope) | 10 | Complete |
+| | **Total (`phy-25`)** | **110** | **100% Covered** |
+
+### #6B. Wave Optics (`phy-26`) — **80 Cards (COMPLETED & PYTHON-VERIFIED)**
+- **Research File:** `research/wave-optics.md`
+- **Card Type Breakdown:** Formula (13) · Concept (15) · Problem / PYQ (52 — 65.0%, including 47 verified 2024–2026 shift-tagged PYQs) · Inline SVGs (3)
+
+| # | Official NTA Sub-Topic | Card Count | Status |
+|---:|---|---:|---|
+| 26.1 | Wavefronts, Huygens' Principle & Reflection/Refraction of Plane Waves | 10 | Complete |
+| 26.2 | Coherence, Superposition & YDSE Intensity / Phase Relations | 18 | Complete |
+| 26.3 | YDSE Fringe Width, Liquid Immersion, Thin Slab Shift & Coincidence | 19 | Complete |
+| 26.4 | Single-Slit Diffraction, Thin Film Interference & Resolving Power | 20 | Complete |
+| 26.5 | Polarisation (Malus's Law, Brewster's Law, Polaroids & Optical Activity) | 13 | Complete |
+| | **Total (`phy-26`)** | **80** | **100% Covered** |
+
 ---
 
 ## Sub-Topic Checklists — Queued Units (To Be Populated Unit-by-Unit)
@@ -184,7 +212,7 @@
 13. **Magnetic Effects of Current & Magnetism** (`phy-18`, `phy-19`): Biot-Savart law, Ampere's law, Lorentz force, moving-coil galvanometer (ammeter/voltmeter), magnetic dipole, para/dia/ferromagnetism.
 14. **Electromagnetic Induction & Alternating Currents** (`phy-20`, `phy-21`): Faraday's & Lenz's laws, motional EMF, self/mutual inductance, AC peak/RMS, LCR series resonance, power factor, transformers.
 15. **Electromagnetic Waves** (`phy-24`): **COMPLETED (70 cards — see detailed table above).**
-16. **Optics** (`phy-23`, `phy-24`): Spherical mirrors, refraction, TIR, prisms, thin lenses, optical instruments; Huygens' principle, YDSE, single-slit diffraction, polarisation (Brewster's law, Malus's law).
+16. **Optics** (`phy-25`, `phy-26`): **COMPLETED (190 cards: 110 Ray Optics + 80 Wave Optics — see detailed tables above).**
 17. **Dual Nature of Matter & Radiation** (`phy-25`): Photoelectric effect, Einstein's equation, de Broglie wavelength.
 18. **Atoms & Nuclei** (`phy-26`, `phy-27`): Rutherford & Bohr models, hydrogen spectrum; nuclear radius, mass defect, binding energy per nucleon, fission & fusion.
 19. **Electronic Devices** (`phy-30`): **COMPLETED (92 cards — see detailed table above).**
