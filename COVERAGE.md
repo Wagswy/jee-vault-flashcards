@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **1 / 54** (#1 Coordination Compounds) |
-| Next Unit on `"continue"` | **#2 Three-Dimensional Geometry** (`math-20` / `math-21`) |
-| Upgraded Cards (Verified) | **110** |
+| Units Fully Researched, Upgraded & Python-Verified | **2 / 54** (#1 Coordination Compounds, #2 Three-Dimensional Geometry) |
+| Next Unit | **#3 Matrices & Determinants** (`math-09`) |
+| Upgraded Cards (Verified) | **215** |
 
 ---
 
@@ -22,8 +22,8 @@
 | Rank | Unit | Subject | App ID(s) | Avg Q/Paper (58 Shifts) | Appeared In | Unit Size & Target | Status | Current Cards |
 |---:|---|---|---|---:|---:|---|---|---:|
 | **1** | **Coordination Compounds** | Chemistry | `chem-17` | **1.9** | 57 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **110** |
-| 2 | Three-Dimensional Geometry | Maths | `math-20`, `math-21` | 1.8 | 58 / 58 | Big (100–150) | Queued (Next) | 14 |
-| 3 | Matrices & Determinants | Maths | `math-09`, `math-10` | 1.7 | 58 / 58 | Big (100–150) | Queued | 14 |
+| **2** | **Three-Dimensional Geometry** | Maths | `math-26` | **1.8** | 58 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **105** |
+| 3 | Matrices & Determinants | Maths | `math-09` | 1.7 | 58 / 58 | Big (100–150) | Queued (Next) | 7 |
 | 4 | Sequences & Series | Maths | `math-04` | 1.7 | 57 / 58 | Big (100–150) | Queued | 7 |
 | 5 | Some Basic Principles of Organic Chemistry (GOC) | Chemistry | `chem-20`, `chem-21` | 1.7 | 53 / 58 | Big (100–150) | Queued | 14 |
 | 6 | Optics (Ray & Wave Optics) | Physics | `phy-23`, `phy-24` | 1.6+ | 55 / 58 | Big (100–150) | Queued | 14 |
@@ -98,6 +98,24 @@
 | 1.10 | Bonding in Metal Carbonyls (Synergic $\sigma/\pi$ Bonding, Bridging CO, EAN Rule) | 7 | Complete |
 | 1.11 | Stability of Coordination Compounds & Biological, Analytical, Medicinal & Industrial Applications (DMG, EDTA, Brown Ring, Cisplatin, Chlorophyll/Haemoglobin/Vitamin B12) | 7 | Complete |
 | | **Total (`chem-17`)** | **110** | **100% Covered** |
+
+
+### #2. Three-Dimensional Geometry (`math-26`) — **105 Cards (COMPLETED & PYTHON-VERIFIED)**
+- **Research File:** `research/three-dimensional-geometry.md`
+- **Syllabus Note:** Planes removed per official NTA JEE Main 2024–2027 syllabus; 100% focused on 3D Straight Lines, DCs/DRs, Angles, Skew/Parallel SD, Foot/Image, and Intersection/Coplanarity.
+- **Card Type Breakdown:** Formula (12) · Concept (12) · Problem / PYQ (73 — 69.5%, including 10 verified 2024–2026 shift-tagged PYQs) · Exception / Trap (4) · Diagram (4 inline SVGs)
+
+| # | Official NTA Sub-Topic | Card Count | Status |
+|---:|---|---:|---|
+| 2.1 | Shortest Distance Between Skew Lines & Parallel Lines | 22 | Complete |
+| 2.2 | Foot of Perpendicular, Perpendicular Distance & Mirror Image in a Line | 20 | Complete |
+| 2.3 | Point of Intersection, Coplanarity & 3D Triangle / Parallelogram Areas | 14 | Complete |
+| 2.4 | Line Perpendicular to Two Skew Lines & Line of Shortest Distance | 10 | Complete |
+| 2.5 | Equations of a Line in Space (Vector, Parametric, Cartesian, Non-Standard & Two-Point) | 11 | Complete |
+| 2.6 | Direction Cosines, Direction Ratios, Cube Diagonals & Collinearity | 12 | Complete |
+| 2.7 | Angle Between Two Lines, Parallelism, Perpendicularity & Quadratic DC Relations | 10 | Complete |
+| 2.8 | 3D Coordinate Basics, Section Formula, Projections & Distance Along Direction | 6 | Complete |
+| | **Total (`math-26`)** | **105** | **100% Covered** |
 
 ---
 
