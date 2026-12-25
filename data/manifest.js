@@ -1189,8 +1189,8 @@ window.JEE_MANIFEST = {
       "weightage": 2.0,
       "books": "NCERT -> Arihant Integral Calc (Amit M. Agarwal) -> PYQs",
       "strategy": "Speed comes from recognizing standard templates: eˣ[f(x)+f'(x)], quadratic-by-quartic (divide by x²), and algebraic twins.",
-      "cardCount": 7
-    },
+      "cardCount": 97
+    , "upgraded": true},
     {
       "id": "math-22",
       "subject": "Mathematics",
@@ -1201,8 +1201,8 @@ window.JEE_MANIFEST = {
       "weightage": 5.0,
       "books": "Arihant Integral Calc -> Sameer Bansal -> Black Book -> PYQs",
       "strategy": "Crown jewel of JEE Calculus (~7% with AUC in Main, Top-3 in Adv); master King's Property, Newton–Leibniz, Walli's, and Limit-of-Sum.",
-      "cardCount": 7
-    },
+      "cardCount": 111
+    , "upgraded": true},
     {
       "id": "math-23",
       "subject": "Mathematics",
