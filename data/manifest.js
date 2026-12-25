@@ -852,7 +852,7 @@ window.JEE_MANIFEST = {
       "weightage": 5.0,
       "books": "NCERT -> M.S. Chouhan -> PYQs",
       "strategy": "Top-tier Organic chapter (~5% Main, ~13% Adv); nail carbocation rearrangements, syn/anti additions, ozonolysis, and EAS directing effects.",
-      "cardCount": 7
+      "cardCount": 117
     },
     {
       "id": "chem-23",

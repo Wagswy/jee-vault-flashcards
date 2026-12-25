@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **18 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, #12 Structure of Atom, Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
-| Next Unit (Priority Queue) | **Hydrocarbons (`chem-22`) → Chemical Thermodynamics (`chem-05`) → Vector Algebra (`math-25`) → Rotational Motion (`phy-07`)** |
-| Upgraded Cards (Verified) | **2,007** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105 + 105) |
+| Units Fully Researched, Upgraded & Python-Verified | **19 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, #12 Structure of Atom, #13 Hydrocarbons, Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
+| Next Unit (Priority Queue) | **Vector Algebra (`math-25`) → Chemical Thermodynamics (`chem-05`) → Rotational Motion (`phy-07`) → Integral Calculus (`math-21`, `math-22`)** |
+| Upgraded Cards (Verified) | **2,124** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105 + 105 + 117) |
 
 ---
 
@@ -35,7 +35,7 @@
 | 12 | Vector Algebra | Maths | `math-25` | 1.3 | 56 / 58 | Big (100–150) | Queued | 7 |
 | **13** | **Differential Equations** *(User Priority #4)* | Maths | `math-24` | **1.3** | 55 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **98** |
 | 14 | Rotational Motion | Physics | `phy-07` | 1.3 | 51 / 58 | Big (100–150) | Queued | 7 |
-| 15 | Hydrocarbons | Chemistry | `chem-22` | 1.3 | 48 / 58 | Big (100–150) | Queued | 7 |
+| **15** | **Hydrocarbons** | Chemistry | **`chem-22`** | **1.3** | 48 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **117** |
 | 16 | Chemical Thermodynamics | Chemistry | `chem-05` | 1.2 | 57 / 58 | Big (100–150) | Queued | 7 |
 | **17** | **Classification of Elements & Periodicity** | Chemistry | **`chem-12`** | **1.2** | 55 / 58 | Small (50–75) | **COMPLETED & VERIFIED** | **105** |
 | 18 | Redox Reactions & Electrochemistry | Chemistry | `chem-09`, `chem-12` | 1.2 | 54 / 58 | Big (100–150) | Queued | 14 |
