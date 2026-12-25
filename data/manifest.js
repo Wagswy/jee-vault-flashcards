@@ -1237,8 +1237,8 @@ window.JEE_MANIFEST = {
       "weightage": 4.8,
       "books": "NCERT -> Cengage Vectors & 3D -> PYQs",
       "strategy": "High-ROI scoring unit; master dot/cross geometry, projection, and (Adv) Scalar & Vector Triple Products.",
-      "cardCount": 7
-    },
+      "cardCount": 112
+    , "upgraded": true},
     {
       "id": "math-26",
       "subject": "Mathematics",

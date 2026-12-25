@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **19 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, #12 Structure of Atom, #13 Hydrocarbons, Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
-| Next Unit (Priority Queue) | **Vector Algebra (`math-25`) → Chemical Thermodynamics (`chem-05`) → Rotational Motion (`phy-07`) → Integral Calculus (`math-21`, `math-22`)** |
-| Upgraded Cards (Verified) | **2,124** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105 + 105 + 117) |
+| Units Fully Researched, Upgraded & Python-Verified | **20 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, #12 Structure of Atom, #13 Hydrocarbons, #14 Vector Algebra, Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
+| Next Unit (Priority Queue) | **Rotational Motion (`phy-07`) → Chemical Thermodynamics (`chem-05`) → Integral Calculus (`math-21`, `math-22`)** |
+| Upgraded Cards (Verified) | **2236** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105 + 105 + 117 + 112) |
 
 ---
 
