@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **20 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, #12 Structure of Atom, #13 Hydrocarbons, #14 Vector Algebra, Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
-| Next Unit (Priority Queue) | **Rotational Motion (`phy-07`) → Chemical Thermodynamics (`chem-05`) → Integral Calculus (`math-21`, `math-22`)** |
-| Upgraded Cards (Verified) | **2236** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105 + 105 + 117 + 112) |
+| Units Fully Researched, Upgraded & Python-Verified | **21 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, #12 Structure of Atom, #13 Hydrocarbons, #14 Vector Algebra, #15 Rotational Motion, Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
+| Next Unit (Priority Queue) | **Integral Calculus (`math-21`, `math-22`) → Chemical Thermodynamics (`chem-05`) → Solutions (`chem-08`)** |
+| Upgraded Cards (Verified) | **2361** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105 + 105 + 117 + 112 + 125) |
 
 ---
 
@@ -34,7 +34,7 @@
 | 11 | Integral Calculus (Indefinite, Definite, **Area Under Curves — Priority #3 DONE**) | Maths | `math-21`, `math-22`, **`math-23`** | 1.4+ | 55 / 58 | Big (100–150) | **Area (`math-23`) COMPLETED & VERIFIED** (`math-21`, `math-22` Queued) | **100** (86 + 14) |
 | 12 | Vector Algebra | Maths | `math-25` | 1.3 | 56 / 58 | Big (100–150) | Queued | 7 |
 | **13** | **Differential Equations** *(User Priority #4)* | Maths | `math-24` | **1.3** | 55 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **98** |
-| 14 | Rotational Motion | Physics | `phy-07` | 1.3 | 51 / 58 | Big (100–150) | Queued | 7 |
+| **14** | **Rotational Motion** | Physics | `phy-07` | **1.3** | 51 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **125** |
 | **15** | **Hydrocarbons** | Chemistry | **`chem-22`** | **1.3** | 48 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **117** |
 | 16 | Chemical Thermodynamics | Chemistry | `chem-05` | 1.2 | 57 / 58 | Big (100–150) | Queued | 7 |
 | **17** | **Classification of Elements & Periodicity** | Chemistry | **`chem-12`** | **1.2** | 55 / 58 | Small (50–75) | **COMPLETED & VERIFIED** | **105** |

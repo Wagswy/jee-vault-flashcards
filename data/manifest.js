@@ -351,8 +351,8 @@ window.JEE_MANIFEST = {
       "weightage": 4.9,
       "books": "HCV (Ch 10) -> Physics Galaxy -> Irodov (1.230–1.275) -> PYQs",
       "strategy": "Anchor chapter for JEE Advanced (~8.2% Adv); master I_COM table, ICR, and conservation of L about stationary pivots.",
-      "cardCount": 7
-    },
+      "cardCount": 125
+    , "upgraded": true},
     {
       "id": "phy-08",
       "subject": "Physics",
