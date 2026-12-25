@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **17 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
-| Next Unit (Priority Queue) | **Structure of Atom (`chem-02`) → Hydrocarbons (`chem-22`) → Chemical Thermodynamics (`chem-05`) → Vector Algebra (`math-25`)** |
-| Upgraded Cards (Verified) | **1,902** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105) |
+| Units Fully Researched, Upgraded & Python-Verified | **18 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, #12 Structure of Atom, Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
+| Next Unit (Priority Queue) | **Hydrocarbons (`chem-22`) → Chemical Thermodynamics (`chem-05`) → Vector Algebra (`math-25`) → Rotational Motion (`phy-07`)** |
+| Upgraded Cards (Verified) | **2,007** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105 + 105) |
 
 ---
 
@@ -46,7 +46,7 @@
 | 23 | Biomolecules | Chemistry | `chem-28` | 1.1 | 50 / 58 | Small (50–75) | Queued | 7 |
 | 24 | Thermodynamics (Physics) | Physics | `phy-12` | 1.1 | 49 / 58 | Big (100–150) | Queued | 7 |
 | **25** | **Electronic Devices (Semiconductors)** *(User Priority #2)* | Physics | `phy-30` | **1.1** | 48 / 58 | Small (50–75) | **COMPLETED & VERIFIED** | **92** |
-| 26 | Atomic Structure (Chemistry) | Chemistry | `chem-02` | 1.1 | 48 / 58 | Big (100–150) | Queued | 7 |
+| **26** | **Atomic Structure (Chemistry)** | Chemistry | **`chem-02`** | **1.1** | 48 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **105** |
 | 27 | Equilibrium (Chemical & Ionic) | Chemistry | `chem-06`, `chem-07` | 1.1 | 47 / 58 | Big (100–150) | Queued | 14 |
 | 28 | Organic Compounds Containing Oxygen (Alcohols, Phenols, Ethers, Aldehydes, Ketones, Carboxylic Acids) | Chemistry | `chem-24`, `chem-25`, `chem-26` | 1.1+ | 47 / 58 | Big (100–150) | Queued | 21 |
 | **29** | **Kinematics (1D, 2D & Relative Motion)** | Physics | `phy-02` | **1.0 ** | 46 / 58  | Big (100–150)  | **COMPLETED & VERIFIED** | **135** |

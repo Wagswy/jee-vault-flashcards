@@ -657,7 +657,7 @@ window.JEE_MANIFEST = {
       "weightage": 5.1,
       "books": "NCERT -> N. Awasthi -> PYQs",
       "strategy": "Overlaps with Modern Physics; focus heavily on quantum numbers, radial/angular nodes, and ψ² vs r graphs.",
-      "cardCount": 7
+      "cardCount": 105
     },
     {
       "id": "chem-03",
