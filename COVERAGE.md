@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **16 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
-| Next Unit (Priority Queue) | **Periodicity (`chem-12`) → Structure of Atom (`chem-02`) → Hydrocarbons (`chem-22`) → Chemical Thermodynamics (`chem-03`)** |
-| Upgraded Cards (Verified) | **1,797** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125) |
+| Units Fully Researched, Upgraded & Python-Verified | **17 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
+| Next Unit (Priority Queue) | **Structure of Atom (`chem-02`) → Hydrocarbons (`chem-22`) → Chemical Thermodynamics (`chem-05`) → Vector Algebra (`math-25`)** |
+| Upgraded Cards (Verified) | **1,902** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105) |
 
 ---
 
@@ -37,7 +37,7 @@
 | 14 | Rotational Motion | Physics | `phy-07` | 1.3 | 51 / 58 | Big (100–150) | Queued | 7 |
 | 15 | Hydrocarbons | Chemistry | `chem-22` | 1.3 | 48 / 58 | Big (100–150) | Queued | 7 |
 | 16 | Chemical Thermodynamics | Chemistry | `chem-05` | 1.2 | 57 / 58 | Big (100–150) | Queued | 7 |
-| 17 | Classification of Elements & Periodicity | Chemistry | `chem-14` | 1.2 | 55 / 58 | Small (50–75) | Queued | 7 |
+| **17** | **Classification of Elements & Periodicity** | Chemistry | **`chem-12`** | **1.2** | 55 / 58 | Small (50–75) | **COMPLETED & VERIFIED** | **105** |
 | 18 | Redox Reactions & Electrochemistry | Chemistry | `chem-09`, `chem-12` | 1.2 | 54 / 58 | Big (100–150) | Queued | 14 |
 | 19 | Units & Measurements | Physics | `phy-01` | 1.2 | 49 / 58 | Small (50–75) | Queued | 7 |
 | 20 | Magnetic Effects of Current & Magnetism | Physics | `phy-18`, `phy-19` | 1.2 | 49 / 58 | Big (100–150) | Queued | 14 |

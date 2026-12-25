@@ -753,7 +753,7 @@ window.JEE_MANIFEST = {
       "weightage": 5.4,
       "books": "NCERT -> V.K. Jaiswal -> PYQs",
       "strategy": "62.5% of JEE Main questions here are Easy-scoring; memorize every NCERT exception in Ionization Enthalpy and Electron Gain Enthalpy!",
-      "cardCount": 7
+      "cardCount": 105
     },
     {
       "id": "chem-13",
