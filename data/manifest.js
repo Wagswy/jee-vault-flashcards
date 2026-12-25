@@ -278,7 +278,7 @@ window.JEE_MANIFEST = {
       "weightage": 4.0,
       "books": "NCERT -> HCV (Ch 1–2) -> PG/DCP -> PYQs",
       "strategy": "Guaranteed high-ROI marks; master % error propagation and Vernier/screw gauge zero-error signs.",
-      "cardCount": 7
+      "cardCount": 80
     },
     {
       "id": "phy-02",
@@ -729,7 +729,7 @@ window.JEE_MANIFEST = {
       "weightage": 4.6,
       "books": "NCERT -> N. Awasthi -> Neeraj Kumar -> PYQs",
       "strategy": "Always appears in both Main & Adv; master Nernst equation, ΔG° additivity for combining half-cells, Kohlrausch's Law, and Faraday electrolysis.",
-      "cardCount": 7
+      "cardCount": 125
     },
     {
       "id": "chem-09",

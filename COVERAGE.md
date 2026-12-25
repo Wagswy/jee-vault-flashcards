@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **23 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, #12 Structure of Atom, #13 Hydrocarbons, #14 Vector Algebra, #15 Rotational Motion, #16 Integral Calculus [Indefinite + Definite + Area], Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #4 Differential Equations) |
-| Next Unit (Priority Queue) | **Electrochemistry (`chem-08`) → Units & Measurements (`phy-01`) → Solutions (`chem-07`) → Chemical Kinetics (`chem-09`) → Chemical Kinetics (`chem-10`)** |
-| Upgraded Cards (Verified) | **2699** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105 + 105 + 117 + 112 + 125 + 97 + 111) |
+| Units Fully Researched, Upgraded & Python-Verified | **25 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, #12 Structure of Atom, #13 Hydrocarbons, #14 Vector Algebra, #15 Rotational Motion, #16 Integral Calculus [Indefinite + Definite + Area], Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #4 Differential Equations) |
+| Next Unit (Priority Queue) | **Solutions (`chem-07`) → Chemical Kinetics (`chem-09`) → Biomolecules (`chem-28`) → Chemical Equilibrium (`chem-04`)** |
+| Upgraded Cards (Verified) | **2904** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105 + 105 + 117 + 112 + 125 + 97 + 111) |
 
 ---
 
@@ -38,8 +38,8 @@
 | **15** | **Hydrocarbons** | Chemistry | **`chem-22`** | **1.3** | 48 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **117** |
 | **16** | **Chemical Thermodynamics & Thermochemistry** | Chemistry | **`chem-03`** | **1.2** | 57 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **130** |
 | **17** | **Classification of Elements & Periodicity** | Chemistry | **`chem-12`** | **1.2** | 55 / 58 | Small (50–75) | **COMPLETED & VERIFIED** | **105** |
-| 18 | Redox Reactions & Electrochemistry | Chemistry | `chem-09`, `chem-12` | 1.2 | 54 / 58 | Big (100–150) | Queued | 14 |
-| 19 | Units & Measurements | Physics | `phy-01` | 1.2 | 49 / 58 | Small (50–75) | Queued | 7 |
+| **18** | **Electrochemistry** | Chemistry | **`chem-08`** | **1.2** | 54 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **125** |
+| **19** | **Units & Measurements** | Physics | **`phy-01`** | **1.2** | 49 / 58 | Small (50–75) | **COMPLETED & VERIFIED** | **80** |
 | 20 | Magnetic Effects of Current & Magnetism | Physics | `phy-18`, `phy-19` | 1.2 | 49 / 58 | Big (100–150) | Queued | 14 |
 | 21 | Solutions | Chemistry | `chem-08` | 1.1 | 52 / 58 | Big (100–150) | Queued | 7 |
 | 22 | Chemical Kinetics | Chemistry | `chem-13` | 1.1 | 51 / 58 | Big (100–150) | Queued | 7 |
