@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **22 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, #12 Structure of Atom, #13 Hydrocarbons, #14 Vector Algebra, #15 Rotational Motion, #16 Integral Calculus [Indefinite + Definite + Area], Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #4 Differential Equations) |
-| Next Unit (Priority Queue) | **Chemical Thermodynamics (`chem-05`) → Solutions (`chem-08`) → Chemical Kinetics (`chem-10`)** |
-| Upgraded Cards (Verified) | **2569** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105 + 105 + 117 + 112 + 125 + 97 + 111) |
+| Units Fully Researched, Upgraded & Python-Verified | **23 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, #11 Periodicity, #12 Structure of Atom, #13 Hydrocarbons, #14 Vector Algebra, #15 Rotational Motion, #16 Integral Calculus [Indefinite + Definite + Area], Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #4 Differential Equations) |
+| Next Unit (Priority Queue) | **Electrochemistry (`chem-08`) → Units & Measurements (`phy-01`) → Solutions (`chem-07`) → Chemical Kinetics (`chem-09`) → Chemical Kinetics (`chem-10`)** |
+| Upgraded Cards (Verified) | **2699** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125 + 105 + 105 + 117 + 112 + 125 + 97 + 111) |
 
 ---
 
@@ -32,11 +32,11 @@
 | **9** | **Electrostatics (`phy-17` DONE; Capacitance `phy-18` Queued)** | Physics | **`phy-17`**, `phy-18` | **1.5** | 53 / 58 | Big (100–150) | **Electrostatics (`phy-17`) COMPLETED & VERIFIED** | **143** (136 + 7) |
 | **10** | **d- and f-Block Elements** | Chemistry | **`chem-16`** | **1.5** | 51 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **125** |
 | **11** | **Integral Calculus (Indefinite, Definite & Area Under Curves)** | Maths | `math-21`, `math-22`, `math-23` | **1.4+** | 55 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **294** (97 + 111 + 86) |
-| 12 | Vector Algebra | Maths | `math-25` | 1.3 | 56 / 58 | Big (100–150) | Queued | 7 |
+| **12** | **Vector Algebra** | Maths | `math-25` | **1.3** | 56 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **112** |
 | **13** | **Differential Equations** *(User Priority #4)* | Maths | `math-24` | **1.3** | 55 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **98** |
 | **14** | **Rotational Motion** | Physics | `phy-07` | **1.3** | 51 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **125** |
 | **15** | **Hydrocarbons** | Chemistry | **`chem-22`** | **1.3** | 48 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **117** |
-| 16 | Chemical Thermodynamics | Chemistry | `chem-05` | 1.2 | 57 / 58 | Big (100–150) | Queued | 7 |
+| **16** | **Chemical Thermodynamics & Thermochemistry** | Chemistry | **`chem-03`** | **1.2** | 57 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **130** |
 | **17** | **Classification of Elements & Periodicity** | Chemistry | **`chem-12`** | **1.2** | 55 / 58 | Small (50–75) | **COMPLETED & VERIFIED** | **105** |
 | 18 | Redox Reactions & Electrochemistry | Chemistry | `chem-09`, `chem-12` | 1.2 | 54 / 58 | Big (100–150) | Queued | 14 |
 | 19 | Units & Measurements | Physics | `phy-01` | 1.2 | 49 / 58 | Small (50–75) | Queued | 7 |
@@ -345,3 +345,7 @@ Research file: `research/purification-and-characterisation.md` · Problems: **35
 | `21.4` | Quantitative Analysis — C & H (Liebig) and N (Dumas & Kjeldahl) | 17 |
 | `21.5` | Quantitative Analysis — Halogens, S, P (Carius), Oxygen (Aluise) & Molar Mass Methods | 13 |
 | **Total** | **Zero empty sub-topics** | **70** |
+
+### #23. Chemical Thermodynamics & Thermochemistry (`chem-03`) — **130 Cards (COMPLETED & PYTHON-VERIFIED)**
+- **Research File:** `research/chemical-thermodynamics.md`
+- **Card Type Breakdown:** Formula (9) · Concept (13) · Problem / PYQ (97 — 74.6%, including 22 verified 2023–2026 shift-tagged PYQs) · Exception / Trap (6) · Diagram (3 inline SVGs: P–V Work Curves, Born–Haber Cycle, Gibbs 4-Quadrant Spontaneity Map)

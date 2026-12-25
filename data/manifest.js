@@ -669,7 +669,7 @@ window.JEE_MANIFEST = {
       "weightage": 5.8,
       "books": "NCERT -> N. Awasthi -> Neeraj Kumar -> PYQs",
       "strategy": "Rising JEE Main weightage (~5.8%); keep Chemistry sign convention (ΔU = q + w, w = −P_ext ΔV) strictly separate from Physics!",
-      "cardCount": 7
+      "cardCount": 130
     },
     {
       "id": "chem-04",
