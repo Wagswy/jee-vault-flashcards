@@ -1,0 +1,473 @@
+/* JEE Vault — Clean Minimal Flashcard UI (Inter, Subject Gradients, 18px+ Readability, Light & Dark Mode) */
+:root {
+  --bg-page: #f7f7f9;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f3f4f6;
+  --bg-inset: #f1f3f6;
+  --bg-track: #e5e7eb;
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.14);
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --gold: #c28722;
+  --gold-soft: rgba(194, 135, 34, 0.12);
+  --gold-border: rgba(194, 135, 34, 0.30);
+
+  /* Active Subject Accent (updated dynamically per deck) */
+  --subj-accent: #d97706;
+  --subj-tint: rgba(217, 119, 6, 0.07);
+  --subj-tint-strong: rgba(217, 119, 6, 0.14);
+  --subj-border: rgba(217, 119, 6, 0.24);
+}
+
+html.dark {
+  --bg-page: #0c0d12;
+  --bg-surface: #14161f;
+  --bg-surface-hover: #1b1e2a;
+  --bg-inset: #191c27;
+  --bg-track: #242838;
+  --border-subtle: rgba(248, 250, 252, 0.08);
+  --border-strong: rgba(248, 250, 252, 0.15);
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #8b95a8;
+  --gold: #e0a943;
+  --gold-soft: rgba(224, 169, 67, 0.14);
+  --gold-border: rgba(224, 169, 67, 0.32);
+
+  --subj-tint: rgba(224, 159, 62, 0.11);
+  --subj-tint-strong: rgba(224, 159, 62, 0.20);
+  --subj-border: rgba(224, 159, 62, 0.30);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.vault-body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
+/* ==================== SURFACES ==================== */
+.vault-header {
+  background: color-mix(in srgb, var(--bg-surface) 88%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.vault-surface {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.vault-accordion {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.vault-inset {
+  background: var(--bg-inset);
+  border: 1px solid var(--border-subtle);
+}
+
+.vault-track { background: var(--bg-track); }
+.vault-border { border-color: var(--border-subtle); }
+
+.vault-text-primary { color: var(--text-primary); }
+.vault-text-secondary { color: var(--text-secondary); }
+.vault-text-muted { color: var(--text-muted); }
+.vault-gold-text { color: var(--gold); }
+
+.vault-gold-bar {
+  background: linear-gradient(90deg, var(--subj-accent), var(--gold));
+}
+
+.vault-subtle-pill {
+  background: var(--bg-inset);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+}
+
+.vault-brand-badge {
+  background: linear-gradient(135deg, #e5b75d 0%, #c08424 100%);
+  color: #120f0a;
+}
+
+/* ==================== SLIDE-OUT MENU DRAWER ==================== */
+.drawer-backdrop {
+  background: rgba(8, 10, 16, 0.52);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  opacity: 0;
+  transition: opacity 0.22s ease;
+}
+
+.drawer-backdrop.is-open { opacity: 1; }
+
+.menu-drawer {
+  background: var(--bg-page);
+  border-right: 1px solid var(--border-strong);
+  box-shadow: 24px 0 60px -16px rgba(0, 0, 0, 0.45);
+  transform: translateX(-104%);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.menu-drawer.is-open { transform: translateX(0); }
+
+.menu-action-row {
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.menu-action-row:hover {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+.subject-branch {
+  background: var(--bg-inset);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.85rem;
+  overflow: hidden;
+}
+
+.subject-branch-chevron {
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.subject-branch.is-open .subject-branch-chevron {
+  transform: rotate(180deg);
+}
+
+.unit-row {
+  background: var(--bg-surface);
+  border: 1px solid transparent;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.unit-row:hover {
+  border-color: var(--border-strong);
+}
+.unit-row.is-active {
+  border-color: var(--gold-border);
+  background: color-mix(in srgb, var(--gold) 10%, var(--bg-surface));
+}
+
+/* Dark Mode Toggle Switch */
+.theme-switch {
+  width: 44px;
+  height: 24px;
+  border-radius: 9999px;
+  background: var(--bg-track);
+  border: 1px solid var(--border-strong);
+  padding: 2px;
+  position: relative;
+  transition: background 0.2s ease, border-color 0.2s ease;
+  cursor: pointer;
+}
+
+.theme-switch.is-dark {
+  background: var(--gold);
+  border-color: var(--gold);
+}
+
+.theme-switch-thumb {
+  display: block;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transform: translateX(0);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.theme-switch.is-dark .theme-switch-thumb {
+  transform: translateX(20px);
+}
+
+/* ==================== BUTTONS & INPUTS ==================== */
+.vault-btn-primary {
+  background: linear-gradient(135deg, #e0ae4f 0%, #bd8626 100%);
+  color: #130f09;
+  font-weight: 600;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.vault-btn-primary:hover { filter: brightness(1.06); }
+
+.vault-btn-outline,
+.vault-icon-btn {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+.vault-btn-outline:hover,
+.vault-icon-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+  background: var(--bg-surface-hover);
+}
+
+.vault-ghost-btn {
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.vault-ghost-btn:hover {
+  background: var(--bg-surface-hover);
+}
+
+.vault-btn-revise {
+  background: rgba(224, 159, 62, 0.12);
+  border: 1.5px solid rgba(224, 159, 62, 0.38);
+  color: #b87314;
+  transition: background 0.15s ease, transform 0.12s ease;
+}
+html.dark .vault-btn-revise { color: #f0b65a; }
+.vault-btn-revise:hover { background: rgba(224, 159, 62, 0.20); }
+.vault-btn-revise:active { transform: scale(0.98); }
+
+.vault-btn-know {
+  background: rgba(61, 153, 112, 0.14);
+  border: 1.5px solid rgba(61, 153, 112, 0.42);
+  color: #21734e;
+  transition: background 0.15s ease, transform 0.12s ease;
+}
+html.dark .vault-btn-know { color: #63c798; }
+.vault-btn-know:hover { background: rgba(61, 153, 112, 0.22); }
+.vault-btn-know:active { transform: scale(0.98); }
+
+.vault-input,
+.vault-select {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.vault-input::placeholder { color: var(--text-muted); }
+.vault-input:focus,
+.vault-select:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px var(--gold-soft);
+}
+
+.vault-chip {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  transition: all 0.15s ease;
+}
+.vault-chip:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+.vault-chip-active {
+  background: var(--gold-soft);
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+/* ==================== FUN 3D FLASHCARD + SUBJECT GRADIENTS ==================== */
+.shadow-vault {
+  box-shadow: 0 24px 54px -20px rgba(15, 23, 42, 0.16), 0 4px 16px -4px rgba(15, 23, 42, 0.06);
+}
+html.dark .shadow-vault {
+  box-shadow: 0 28px 60px -18px rgba(0, 0, 0, 0.72), 0 6px 20px -6px rgba(0, 0, 0, 0.45);
+}
+
+.vault-card-front {
+  background: linear-gradient(155deg, var(--bg-surface) 0%, color-mix(in srgb, var(--subj-accent) 7%, var(--bg-surface)) 100%);
+  border: 1.5px solid var(--subj-border);
+}
+
+.vault-card-back {
+  background: linear-gradient(165deg, var(--bg-surface) 0%, color-mix(in srgb, var(--subj-accent) 10%, var(--bg-surface)) 100%);
+  border: 1.5px solid var(--subj-border);
+}
+
+.vault-trap-box {
+  background: rgba(216, 99, 117, 0.09);
+  border: 1px solid rgba(216, 99, 117, 0.28);
+}
+
+.card-scene { perspective: 1600px; }
+
+.study-card-shell {
+  position: relative;
+  touch-action: pan-y;
+  user-select: none;
+  border-radius: 1.75rem;
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease, box-shadow 0.18s ease;
+  will-change: transform;
+}
+
+.study-card-shell.is-dragging { transition: none; }
+.study-card-shell.swipe-out-right { transform: translateX(118%) rotate(9deg); opacity: 0; }
+.study-card-shell.swipe-out-left  { transform: translateX(-118%) rotate(-9deg); opacity: 0; }
+
+/* Swipe colour feedback glow */
+.study-card-shell.drag-know .vault-card-front,
+.study-card-shell.drag-know .vault-card-back {
+  border-color: #3d9970;
+  box-shadow: 0 0 0 3px rgba(61, 153, 112, 0.22), 0 24px 50px -16px rgba(61, 153, 112, 0.30);
+}
+
+.study-card-shell.drag-revise .vault-card-front,
+.study-card-shell.drag-revise .vault-card-back {
+  border-color: #e09f3e;
+  box-shadow: 0 0 0 3px rgba(224, 159, 62, 0.22), 0 24px 50px -16px rgba(224, 159, 62, 0.30);
+}
+
+.card-3d {
+  position: relative;
+  width: 100%;
+  height: clamp(460px, 62vh, 580px);
+  transform-style: preserve-3d;
+  transition: transform 0.56s cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+
+.card-3d.is-flipped { transform: rotateY(180deg); }
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.card-face-back { transform: rotateY(180deg); }
+
+/* Swipe Stamps */
+.swipe-stamp {
+  position: absolute;
+  top: 1.5rem;
+  z-index: 30;
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.1s ease;
+  backdrop-filter: blur(6px);
+}
+
+.swipe-stamp-know {
+  left: 1.5rem;
+  background: rgba(61, 153, 112, 0.18);
+  color: #2e8b61;
+  border: 2px solid #3d9970;
+}
+html.dark .swipe-stamp-know { color: #63c798; }
+
+.swipe-stamp-revise {
+  right: 1.5rem;
+  background: rgba(224, 159, 62, 0.18);
+  color: #b87314;
+  border: 2px solid #e09f3e;
+}
+html.dark .swipe-stamp-revise { color: #f0b65a; }
+
+/* ==================== 18px+ READABILITY, HIGHLIGHTED FORMULAS & OVERFLOW SAFETY ==================== */
+.card-question-text {
+  font-size: 1.1875rem; /* 19px */
+  line-height: 1.6;
+}
+
+@media (min-width: 640px) {
+  .card-question-text {
+    font-size: 1.3125rem; /* 21px */
+  }
+}
+
+.card-answer-text {
+  font-size: 1.125rem; /* 18px minimum */
+  line-height: 1.68;
+}
+
+.card-trap-text {
+  font-size: 1.125rem; /* 18px minimum */
+  line-height: 1.6;
+}
+
+.card-rich-body {
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.card-rich-body p { margin: 0 0 0.75rem 0; }
+.card-rich-body p:last-child { margin-bottom: 0; }
+
+/* Highlighted Key Formulas (display equations) */
+.katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.85rem 1rem;
+  margin: 0.85rem 0 !important;
+  border-radius: 0.9rem;
+  background: var(--subj-tint);
+  border: 1px solid var(--subj-border);
+  -webkit-overflow-scrolling: touch;
+}
+
+.katex-display > .katex {
+  max-width: 100%;
+  white-space: nowrap;
+}
+
+.katex {
+  font-size: 1.06em;
+  max-width: 100%;
+}
+
+/* Inline formula subtle highlight inside answers */
+.card-answer-text .katex {
+  padding: 0.05rem 0.22rem;
+  border-radius: 0.35rem;
+  background: var(--subj-tint);
+}
+.card-answer-text .katex-display .katex {
+  padding: 0;
+  background: transparent;
+}
+
+.sci-sup, .sci-sub {
+  font-size: 0.72em;
+  line-height: 0;
+  position: relative;
+  font-weight: 600;
+}
+.sci-sup { vertical-align: baseline; top: -0.44em; padding-left: 0.03em; }
+.sci-sub { vertical-align: baseline; bottom: -0.22em; padding-left: 0.02em; }
+
+.thin-scroll::-webkit-scrollbar { width: 5px; height: 5px; }
+.thin-scroll::-webkit-scrollbar-track { background: transparent; }
+.thin-scroll::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.32); border-radius: 9999px; }
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.96); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+.toast-animate { animation: toastIn 0.22s ease-out forwards; }
+
+.card-diagram-box svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
