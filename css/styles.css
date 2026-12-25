@@ -464,4 +464,20 @@ html.dark .shadow-vault {
 }
 .toast-animate { animation: toastIn 0.22s ease-out forwards; }
 
-.card-diagram-box svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.card-diagram-box {
+  flex-shrink: 0;
+  color: var(--text-primary);
+  overflow: hidden;
+}
+.card-diagram-box svg {
+  width: 100% !important;
+  max-width: 460px;
+  max-height: 230px;
+  height: auto !important;
+  display: block;
+  margin: 0 auto;
+}
+.card-diagram-box-compact svg {
+  max-width: 420px;
+  max-height: 190px;
+}
