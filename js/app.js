@@ -807,7 +807,9 @@
       bmBtn.innerHTML = `<i data-lucide="star" class="w-5 h-5 ${isBm ? 'fill-current' : ''}"></i>`;
     });
 
-    renderRichContent(document.getElementById('card-front-content'), card.q);
+    const cardQ = card.q || card.front || '';
+    const cardA = card.a || card.back || '';
+    renderRichContent(document.getElementById('card-front-content'), cardQ);
     const diagBox = document.getElementById('card-diagram-box');
     if (diagBox) {
       if (card.diagramSvg) {
@@ -819,8 +821,18 @@
       }
     }
 
-    renderRichContent(document.getElementById('card-back-question-mini'), card.q);
-    renderRichContent(document.getElementById('card-back-content'), card.a);
+    renderRichContent(document.getElementById('card-back-question-mini'), cardQ);
+    renderRichContent(document.getElementById('card-back-content'), cardA);
+    const backDiagBox = document.getElementById('card-back-diagram-box');
+    if (backDiagBox) {
+      if (card.diagramSvg) {
+        backDiagBox.innerHTML = card.diagramSvg;
+        backDiagBox.classList.remove('hidden');
+      } else {
+        backDiagBox.innerHTML = '';
+        backDiagBox.classList.add('hidden');
+      }
+    }
 
     const trapBox = document.getElementById('card-trap-box');
     if (trapBox) {
@@ -854,13 +866,14 @@
           </div>
         </div>
         <div class="cram-q card-rich-body text-sm sm:text-base font-bold vault-text-primary" data-idx="${i}"></div>
+        ${card.diagramSvg ? `<div class="card-diagram-box card-diagram-box-compact w-full rounded-xl vault-inset p-3">${card.diagramSvg}</div>` : ''}
         <div class="cram-a card-rich-body text-sm vault-text-secondary rounded-xl vault-answer-box p-3.5" data-idx="${i}"></div>
         ${card.trap ? `<div class="cram-t card-rich-body text-xs vault-text-primary vault-trap-box rounded-xl px-3.5 py-2.5" data-idx="${i}"></div>` : ''}
       </article>
     `).join('');
 
-    listEl.querySelectorAll('.cram-q').forEach((el) => renderRichContent(el, state.filteredCards[Number(el.dataset.idx)].q));
-    listEl.querySelectorAll('.cram-a').forEach((el) => renderRichContent(el, state.filteredCards[Number(el.dataset.idx)].a));
+    listEl.querySelectorAll('.cram-q').forEach((el) => { const c = state.filteredCards[Number(el.dataset.idx)]; renderRichContent(el, c.q || c.front || ''); });
+    listEl.querySelectorAll('.cram-a').forEach((el) => { const c = state.filteredCards[Number(el.dataset.idx)]; renderRichContent(el, c.a || c.back || ''); });
     listEl.querySelectorAll('.cram-t').forEach((el) => renderRichContent(el, '**Trap:** ' + state.filteredCards[Number(el.dataset.idx)].trap));
   }
 
