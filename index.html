@@ -268,10 +268,12 @@
                 </div>
 
                 <!-- Front Body -->
-                <div class="my-auto py-4 flex-1 flex flex-col justify-center items-center overflow-y-auto thin-scroll gap-4">
-                  <div id="card-front-kicker" class="text-[11px] font-bold uppercase tracking-[0.14em] vault-text-muted">Law / Formula / Concept</div>
-                  <div id="card-front-content" class="w-full py-6 px-4 sm:px-7 rounded-2xl vault-inset card-rich-body text-base sm:text-xl font-bold vault-text-primary text-center"></div>
-                  <div id="card-diagram-box" class="card-diagram-box hidden w-full rounded-2xl vault-inset p-4"></div>
+                <div class="flex-1 min-h-0 overflow-y-auto thin-scroll py-2">
+                  <div class="min-h-full flex flex-col justify-center items-center gap-3.5 py-2">
+                    <div id="card-front-kicker" class="text-[11px] font-bold uppercase tracking-[0.14em] vault-text-muted shrink-0">Law / Formula / Concept</div>
+                    <div id="card-front-content" class="w-full py-5 px-4 sm:px-7 rounded-2xl vault-inset card-rich-body text-base sm:text-xl font-bold vault-text-primary text-center shrink-0"></div>
+                    <div id="card-diagram-box" class="card-diagram-box hidden w-full rounded-2xl vault-inset p-3.5 shrink-0"></div>
+                  </div>
                 </div>
 
                 <!-- Front Footer -->
@@ -294,10 +296,12 @@
                 </div>
 
                 <!-- Back Body -->
-                <div class="my-auto py-3 flex-1 flex flex-col gap-3.5 overflow-y-auto thin-scroll">
-                  <div class="p-4 sm:p-5 rounded-2xl vault-answer-box">
+                <div class="my-auto py-3 flex-1 min-h-0 flex flex-col gap-3.5 overflow-y-auto thin-scroll">
+                  <div class="p-4 sm:p-5 rounded-2xl vault-answer-box shrink-0">
                     <div id="card-back-content" class="card-rich-body text-sm sm:text-base font-medium vault-text-primary"></div>
                   </div>
+
+                  <div id="card-back-diagram-box" class="card-diagram-box card-diagram-box-compact hidden w-full rounded-2xl vault-inset p-3 shrink-0"></div>
 
                   <div id="card-trap-box" class="hidden flex items-start gap-2.5 p-3.5 rounded-xl vault-trap-box">
                     <i data-lucide="alert-circle" class="w-4 h-4 text-[#d86375] shrink-0 mt-0.5"></i>
