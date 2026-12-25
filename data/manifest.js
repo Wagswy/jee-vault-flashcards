@@ -801,7 +801,7 @@ window.JEE_MANIFEST = {
       "weightage": 5.6,
       "books": "NCERT (Line-by-Line!) -> V.K. Jaiswal -> PYQs",
       "strategy": "Top-5 JEE Main Chemistry chapter (~5.6%); memorize 3d E°(M²⁺/M) values, KMnO₄/K₂Cr₂O₇ reactions, and Lanthanoid contraction.",
-      "cardCount": 7
+      "cardCount": 125
     },
     {
       "id": "chem-17",

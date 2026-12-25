@@ -11,9 +11,9 @@
 | Metric | Count |
 |---|---|
 | Official NTA Units Tracked | 54 (20 Physics · 20 Chemistry · 14 Maths) |
-| Units Fully Researched, Upgraded & Python-Verified | **15 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
-| Next Unit (Priority Queue) | **#10 d- and f-Block Elements (`chem-16`) → Chemical Thermodynamics (`chem-03`) → Periodicity (`chem-12`)** |
-| Upgraded Cards (Verified) | **1,672** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136) |
+| Units Fully Researched, Upgraded & Python-Verified | **16 / 54** (#1 Coordination Compounds, #2 3D Geometry, #3 Matrices & Determinants, #4 Sequences & Series, #5 GOC & Isomerism + Purification & Characterisation, #6 Optics [Ray + Wave], #7 Current Electricity, #8 Chemical Bonding, #9 Electrostatics, #10 d- and f-Block Elements, Kinematics, Priority #1 EM Waves, Priority #2 Semiconductors, Priority #3 Area Under Curves, Priority #4 Differential Equations) |
+| Next Unit (Priority Queue) | **Periodicity (`chem-12`) → Structure of Atom (`chem-02`) → Hydrocarbons (`chem-22`) → Chemical Thermodynamics (`chem-03`)** |
+| Upgraded Cards (Verified) | **1,797** (110 + 105 + 110 + 110 + 115 + 70 + 110 + 80 + 115 + 70 + 92 + 86 + 98 + 130 + 135 + 136 + 125) |
 
 ---
 
@@ -30,7 +30,7 @@
 | **7** | **Current Electricity** | Physics | `phy-19` | **1.6** | 50 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **115** |
 | **8** | **Chemical Bonding & Molecular Structure** | Chemistry | `chem-13` | **1.5** | 54 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **130** |
 | **9** | **Electrostatics (`phy-17` DONE; Capacitance `phy-18` Queued)** | Physics | **`phy-17`**, `phy-18` | **1.5** | 53 / 58 | Big (100–150) | **Electrostatics (`phy-17`) COMPLETED & VERIFIED** | **143** (136 + 7) |
-| 10 | d- and f-Block Elements | Chemistry | `chem-16` | 1.5 | 51 / 58 | Big (100–150) | Queued | 7 |
+| **10** | **d- and f-Block Elements** | Chemistry | **`chem-16`** | **1.5** | 51 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **125** |
 | 11 | Integral Calculus (Indefinite, Definite, **Area Under Curves — Priority #3 DONE**) | Maths | `math-21`, `math-22`, **`math-23`** | 1.4+ | 55 / 58 | Big (100–150) | **Area (`math-23`) COMPLETED & VERIFIED** (`math-21`, `math-22` Queued) | **100** (86 + 14) |
 | 12 | Vector Algebra | Maths | `math-25` | 1.3 | 56 / 58 | Big (100–150) | Queued | 7 |
 | **13** | **Differential Equations** *(User Priority #4)* | Maths | `math-24` | **1.3** | 55 / 58 | Big (100–150) | **COMPLETED & VERIFIED** | **98** |
